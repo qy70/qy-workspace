@@ -28,7 +28,7 @@
   <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/最新版本-v2.1.0--beta.2%20(25.2%20MiB)-2f6fed?style=flat-square" alt="Release v2.1.0-beta.2"></a>
   <img src="https://img.shields.io/badge/物理实测-macOS%2026.6%20(arm64%2C%20构建最低%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/协议-免费公开测试版（专有软件）-27272a?style=flat-square" alt="Free Public Beta"></a>
-  <a href="https://ssrqy.cn"><img src="https://img.shields.io/badge/官网-ssrqy.cn-2f6fed?style=flat-square" alt="ssrqy.cn"></a>
+  <a href="https://ssrqy.cn/projects/agents/"><img src="https://img.shields.io/badge/官网-ssrqy.cn-2f6fed?style=flat-square" alt="ssrqy.cn"></a>
 </p>
 
 <p align="center">
@@ -37,6 +37,7 @@
   <a href="#技术架构">技术架构</a> &nbsp;·&nbsp;
   <a href="#实证工程指标">工程实证</a> &nbsp;·&nbsp;
   <a href="#真实研发历程">研发历程</a> &nbsp;·&nbsp;
+  <a href="https://ssrqy.cn/projects/agents/#agents-walkthrough">30 秒看懂（无需安装）</a> &nbsp;·&nbsp;
   <a href="#安装与快速开始">安装下载</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">社区讨论</a>
 </p>

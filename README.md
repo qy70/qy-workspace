@@ -28,7 +28,7 @@
   <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/release-v2.1.0--beta.2%20(25.2%20MiB)-2f6fed?style=flat-square" alt="Release v2.1.0-beta.2"></a>
   <img src="https://img.shields.io/badge/verified%20on-macOS%2026.6%20(arm64%2C%20min%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Free%20Public%20Beta%20(Proprietary)-27272a?style=flat-square" alt="License Free Public Beta"></a>
-  <a href="https://ssrqy.cn"><img src="https://img.shields.io/badge/website-ssrqy.cn-2f6fed?style=flat-square" alt="Website ssrqy.cn"></a>
+  <a href="https://ssrqy.cn/en/projects/agents/"><img src="https://img.shields.io/badge/website-ssrqy.cn-2f6fed?style=flat-square" alt="Website ssrqy.cn"></a>
 </p>
 
 <p align="center">
@@ -37,6 +37,7 @@
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#verified-engineering-benchmarks">Benchmarks</a> &nbsp;·&nbsp;
   <a href="#development-timeline">R&amp;D Timeline</a> &nbsp;·&nbsp;
+  <a href="https://ssrqy.cn/en/projects/agents/#agents-walkthrough">30-second walkthrough (no install)</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">Discussions</a>
 </p>
