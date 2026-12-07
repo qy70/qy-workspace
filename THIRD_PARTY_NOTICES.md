@@ -40,7 +40,6 @@ Verified via `otool -L` on `python3.11` and `libpython3.11.dylib`:
 
 ## 3. Intentionally Pruned / Excluded Components
 - **`pip` (`26.3`), `setuptools` (`84.2.1`), `Tcl/Tk` (`libtcl9.0`, `libtcl9tk9.0`, `_tkinter`, `idlelib`, `turtledemo`)**: Unused at runtime by QY Workspace and intentionally removed from the `v2.1.0-beta.2` standalone runtime bundle.
-- **`xhs-note-compliance`**: Intentionally excluded from all public beta distributions.
 
 ---
 
