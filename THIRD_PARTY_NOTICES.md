@@ -1,29 +1,48 @@
-# Third-Party Notices / 第三方许可与依赖声明
+# Third-Party Open-Source Notices / 第三方开源组件声明
 
-**QY Workspace (`v2.1.0-beta.1`)** is designed with **zero third-party PyPI runtime libraries** and **zero external web CDN dependencies** in its application UI.
+**QY Workspace (`v2.1.0-beta.2`)** application logic uses **zero third-party PyPI runtime dependencies** and **zero external web CDNs**.
 
-The only third-party open-source software bundled inside `QY-Workspace-2.1.0-beta.1-arm64.dmg` is the embedded standalone Python runtime required so clean Macs do not need Xcode Command Line Tools or system Python modifications:
+To run cleanly on macOS systems without requiring Xcode Command Line Tools or a pre-installed Python runtime, `QY Workspace.app/Contents/Resources/python/` embeds an unmodified CPython runtime derived from `astral-sh/python-build-standalone` (with unused `pip`, `setuptools`, and `Tcl/Tk` distributions intentionally pruned in `beta.2` to minimize binary footprint and redistribution complexity).
 
-## 1. Bundled Runtime Components
+All required license texts listed below are included directly inside **both**:
+1. The mounted `.dmg` root: `LICENSE.md`, `THIRD_PARTY_NOTICES.md`, and `LICENSES/*.txt`
+2. Inside the application bundle: `QY Workspace.app/Contents/Resources/LICENSES/`
 
-| Component | Version / Release | Source | License | Purpose |
+---
+
+## 1. Bundled Components Included in `v2.1.0-beta.2`
+
+| Component | Exact Observed Version | Upstream Source / Origin | License | Full License File in `LICENSES/` |
 | --- | --- | --- | --- | --- |
-| **CPython** | `3.11.18` | https://www.python.org/ | Python Software Foundation License v2 (`PSF-2.0`) | Isolated Python 3.11 interpreter inside `QY Workspace.app/Contents/Resources/python/` |
-| **python-build-standalone** | Release `20261201` (`aarch64-apple-darwin-install_only`) | https://github.com/astral-sh/python-build-standalone | MPL-2.0 / Apache-2.0 / MIT (build scripts & linked libs) | Portable Apple Silicon relocatable Python build (`SHA256` verified against upstream `SHA256SUMS`) |
+| **CPython** | `3.11.18` (Clang 23.1.3) | https://www.python.org/ | Python Software Foundation License v2 (`PSF-2.0`) | [PSF-2.0.txt](LICENSES/PSF-2.0.txt) (also at `python/lib/python3.11/LICENSE.txt`) |
+| **python-build-standalone** | `20261201` (`aarch64-apple-darwin-install_only`) | https://github.com/astral-sh/python-build-standalone | Mozilla Public License 2.0 (`MPL-2.0`) | [MPL-2.0.txt](LICENSES/MPL-2.0.txt) |
+| **OpenSSL** (statically linked in `libpython3.11`) | `3.5.10` (`1 Dec 2026`) | https://www.openssl.org/ | Apache License 2.0 (`Apache-2.0`) | [Apache-2.0.txt](LICENSES/Apache-2.0.txt) |
+| **SQLite** (statically linked in `libpython3.11`) | `3.54.1` | https://www.sqlite.org/ | Public Domain / SQLite Blessing | [SQLite-Public-Domain.txt](LICENSES/SQLite-Public-Domain.txt) |
+| **Expat XML Parser** (statically linked) | `2.11.0` | https://libexpat.github.io/ | MIT License (`MIT`) | [MIT.txt](LICENSES/MIT.txt) |
+| **bzip2 / libbzip2** (statically linked) | `1.0.8` | https://sourceware.org/bzip2/ | bzip2 License (`bzip2-1.0.6`) | [bzip2-1.0.6.txt](LICENSES/bzip2-1.0.6.txt) |
+| **XZ Utils / liblzma** (statically linked) | Upstream `python-build-standalone 20261201` | https://tukaani.org/xz/ | 0BSD / Public Domain | [XZ-0BSD-Public-Domain.txt](LICENSES/XZ-0BSD-Public-Domain.txt) |
+| **libffi** (statically linked) | Upstream `python-build-standalone 20261201` | https://sourceware.org/libffi/ | MIT License (`MIT`) | [MIT.txt](LICENSES/MIT.txt) |
+| **mpdecimal** (statically linked) | Upstream `python-build-standalone 20261201` | https://www.bytereef.org/mpdecimal/ | BSD 2-Clause License (`BSD-2-Clause`) | [BSD-2-Clause.txt](LICENSES/BSD-2-Clause.txt) |
+| **libb2 (BLAKE2)** (statically linked) | Upstream `python-build-standalone 20261201` | https://blake2.net/ | CC0-1.0 / Public Domain | (Public domain dedication) |
 
-### Upstream Embedded Libraries in `python-build-standalone` (`cpython-3.11.18+20261201`)
-Per Astral's standalone CPython distribution, dynamically linked dependencies inside `Contents/Resources/python/lib/` include OpenSSL, SQLite, zlib, XZ Utils, bzip2, libffi, ncurses, readline, and Tcl/Tk, each governed by their respective permissive / open-source licenses published with the `20261201` upstream release:
-- Upstream license index & full texts: https://github.com/astral-sh/python-build-standalone/releases/tag/20261201
-- Upstream SHA-256 checksum verified during build:
-  `653584400c79b3c1049634c07c37cf84c4068667aa9557f3e9cf3c045cd19bce  cpython-3.11.18+20261201-aarch64-apple-darwin-install_only.tar.gz`
+---
 
-## 2. Host Native System Frameworks (Not Redistributed)
-- **Apple Cocoa & WebKit** (`macOS 13.0+` system frameworks, linked dynamically at runtime by `WorkbenchApp`)
-- **macOS Seatbelt (`sandbox-exec`)** (built-in OS utility invoked for background task isolation)
+## 2. Dynamic Links to macOS System Libraries (Not Redistributed)
+Verified via `otool -L` on `python3.11` and `libpython3.11.dylib`:
+- `/System/Library/Frameworks/CoreFoundation.framework`
+- `/System/Library/Frameworks/SystemConfiguration.framework`
+- `/usr/lib/libSystem.B.dylib`
+- `/usr/lib/libz.1.dylib`
+- `/usr/lib/libncurses.5.4.dylib` & `/usr/lib/libpanel.5.4.dylib`
+- `/usr/lib/libedit.3.dylib`
 
-## 3. Intentionally Excluded Optional Components
-- **`xhs-note-compliance`**: An optional domain-specific lexicon Skill used internally during early development (MIT-licensed, `Copyright (c) 2026 gududefengzhong`) is **intentionally excluded** from the `v2.1.0-beta.1` Public Beta installer. The Public Beta ships only clean generic starter roles (`midplatform-director`, `cn-trend-researcher`, `retro-archivist`).
+---
 
-## 4. Web UI & Brand Assets
-- All HTML/CSS/JavaScript served from `Contents/Resources/runtime/02_工作台工程/web/` is self-contained with zero third-party CDNs or analytics trackers.
-- Brand icon (`brand-icon.png`) and visual architecture assets are original project assets (`Copyright © 2026 QY Workspace`).
+## 3. Intentionally Pruned / Excluded Components
+- **`pip` (`26.3`), `setuptools` (`84.2.1`), `Tcl/Tk` (`libtcl9.0`, `libtcl9tk9.0`, `_tkinter`, `idlelib`, `turtledemo`)**: Unused at runtime by QY Workspace and intentionally removed from the `v2.1.0-beta.2` standalone runtime bundle.
+- **`xhs-note-compliance`**: Intentionally excluded from all public beta distributions.
+
+---
+
+## 4. Source Code Availability Notice (MPL-2.0)
+The `python-build-standalone` build scripts distributed under `MPL-2.0` are unmodified upstream scripts available at https://github.com/astral-sh/python-build-standalone.

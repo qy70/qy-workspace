@@ -1,23 +1,13 @@
-# Changelog
+# Changelog / 更新记录
 
-All notable releases and verified engineering milestones for **QY Workspace (`qy-workspace`)** are recorded here.
+All notable public repository milestones are documented here with explicit separation between internal R&D dates and public GitHub releases.
 
-## `v2.1.0-beta.1` — 2026-12-07 (Pre-release / macOS Apple Silicon Public Beta)
+## `[Unreleased / Pending Release Gate] v2.1.0-beta.2-rc` — 2026-12-07
+- **Dual Cognitive Isolation:** Replaced internal cognitive masters and 17 private R&D skills with newly authored, public-risk-acceptable Public Beta specs (`master_core_compact.md`, `console_system.md`, `midplatform_gemini.md`, empty `user_preferences.md`, and 6 lightweight `public_guides`). Verified `11.50 / 12` vs `11.80 / 12` Private control across 10 blind-scored tasks (`0` critical fails).
+- **Workflow & Starter Certification Fixes:** Fixed `general_delivery.json` (`role` vs runtime `agent` separation, `approval_kind: "final_delivery"`, terminal `retro_archive` stage), and bundled real-model-examined & trial-certified portable `_exams/` evidence for all 3 starter roles.
+- **Standalone Unified CLI Callback (`qy-hub`):** Generated per-launch executable `$APP_DIR/bin/qy-hub` using `shlex.quote` for spaces and Chinese paths, eliminating `/usr/bin/python3` and missing `hub.py` errors in sandboxed stage handoffs.
+- **License & Footprint Hygiene:** Pruned unused `pip`, `setuptools`, and `Tcl/Tk` from bundled CPython (`3.11.18`), and bundled `LICENSE.md`, `THIRD_PARTY_NOTICES.md`, and full upstream `LICENSES/` in both the `.dmg` root and `.app/Contents/Resources/LICENSES/`.
 
-Based on frozen engineering baseline `b811c9598aabf5b3` (`P01-R3` final sign-off).
-
-### Highlights
-- **Standalone macOS Apple Silicon `.dmg` (`QY-Workspace-2.1.0-beta.1-arm64.dmg`)**:
-  - Bundles self-contained CPython `3.11.18` (`astral-sh/python-build-standalone 20261201`) + Cython-compiled arm64 Mach-O engine binaries (`*.cpython-311-darwin.so`), zero Xcode CLI Tools or system Python required on target Macs.
-  - Native Swift + WebKit desktop wrapper (`QY Workspace.app`, `macOS 13.0+`) storing writable user data safely inside `~/Library/Application Support/QY Workspace/`.
-  - Ships with clean generic starter pack (`3` digital employees: `midplatform-director`, `cn-trend-researcher`, `retro-archivist`; `new_project` and `general_delivery` pipelines).
-- **Onboarding & Safety Foundations (from P01-R3)**:
-  - 6-screen minimalist onboarding with Dark/Light theme switcher, CLI readiness probe, and **10-step offline interactive walkthrough** (zero model calls).
-  - Read-only Main AI modes by default (`Smart Judge / Discuss / Research / Plan`) + single-turn execution authorization modal.
-  - Bidirectional directory containment checks rejecting parent/child overlaps with shared read-only knowledge or internal app directories (`HTTP 400`).
-  - Strict single-task final completion verification (`_verify_real_task_final_completion`) binding formal artifact SHA-256 digests and terminal `boss_review` approvals before updating experience notes.
-
-### Known Limitations
-- **Ad-hoc signed only (`D1`)**: Not notarized with Apple Developer ID; first open requires **System Settings → Privacy & Security → Open Anyway**.
-- **Apple Silicon (`arm64`) only** (`macOS 13.0+`). Intel Macs, Windows, and Linux are unsupported in this beta.
-- **5-user external stranger validation (`A17`)**: Still `NOT_RUN` prior to public beta launch; usability feedback is actively collected via Discussions/Issues.
+## `[Taken Down for Maintenance] v2.1.0-beta.1` — 2026-12-07T07:15:45Z
+- Initial public pre-release on `qy70/qy-workspace` built from frozen internal baseline `b811c9598aabf5b3`.
+- Installers temporarily removed during R9 quality & asset isolation remediation (repository & release history preserved).

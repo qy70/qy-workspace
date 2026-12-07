@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="365" viewBox="0 0 954 365" role="img" aria-label="Public Beta vs Private Full Benchmarks and Historical F07 Reuse">
+  <rect width="954" height="365" rx="14" fill="#0D1117"/>
+  <!-- Left Card: Public Beta vs Private Full 10-Case Blind Comparison + Historical C1/C2 -->
+  <g transform="translate(20,20)">
+    <rect width="447" height="325" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14.5" font-weight="700" fill="#F0F6FC">Cognitive Comparison: Public Beta vs Private Full</text>
+    <text x="22" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#8B949E">10 Paired Cases (gemini-4-hydrogen) · Blind Judge (gemini-4-neon)</text>
+
+    <rect x="22" y="70" width="12" height="12" rx="3" fill="#4B5563"/>
+    <text x="40" y="80" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" fill="#8B949E">Private Full (10/10)</text>
+    <rect x="172" y="70" width="12" height="12" rx="3" fill="#FAFAFA"/>
+    <text x="190" y="80" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" fill="#F0F6FC">Public Beta (10/10)</text>
+
+    <text x="22" y="112" font-family="-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#F0F6FC">Public Beta vs Private Full Mean Score (/12)</text>
+    <rect x="22" y="122" width="240" height="15" rx="4" fill="#4B5563"/>
+    <text x="270" y="134" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.2" fill="#8B949E">11.80 / 12 (Private)</text>
+    <rect x="22" y="143" width="234" height="15" rx="4" fill="#FAFAFA"/>
+    <text x="264" y="155" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">11.50 / 12 (-0.30)</text>
+
+    <text x="22" y="188" font-family="-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#F0F6FC">Private Full Historical Reference (C1/C2 Baseline)</text>
+    <rect x="22" y="198" width="185" height="15" rx="4" fill="#4B5563"/>
+    <text x="215" y="210" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.2" fill="#8B949E">Raw Prompt: 9.42 / 7.50</text>
+    <rect x="22" y="219" width="240" height="15" rx="4" fill="#FAFAFA"/>
+    <text x="270" y="231" font-family="-apple-system,Segoe UI,sans-serif" font-size="11.2" font-weight="700" fill="#F0F6FC">Full: 11.58 / 12.00</text>
+
+    <rect x="22" y="256" width="403" height="48" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <text x="32" y="275" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#F0F6FC">Public Beta Critical Fails: <tspan font-weight="700" fill="#22C55E">0 / 10</tspan> (Intent=2.0, Control=2.0)</text>
+    <text x="32" y="293" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10.2" fill="#8B949E">Initial batch: 1 M01 HTTP/2 EOF (10.30/12); 11.50 after retry.</text>
+  </g>
+
+  <!-- Right Card: F07 Two-Round Reuse Loop (Historical Full Baseline) -->
+  <g transform="translate(487,20)">
+    <rect width="447" height="325" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14.5" font-weight="700" fill="#F0F6FC">F07 Two-Round Reuse (Private Baseline)</text>
+    <text x="22" y="54" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#8B949E">R1 Initial vs Post-Rework vs R2 First-Pass (0 Rework)</text>
+
+    <text x="22" y="96" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#F0F6FC">Project A (Research/Growth · /100)</text>
+    <rect x="22" y="106" width="197" height="14" rx="4" fill="#4B5563"/>
+    <text x="227" y="117" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" fill="#8B949E">R1 Initial: 68 (Rework→92)</text>
+    <rect x="22" y="126" width="261" height="14" rx="4" fill="#FAFAFA"/>
+    <text x="291" y="137" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#F0F6FC">R2 First-Pass: 90 (0 rework)</text>
+    <text x="22" y="157" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" fill="#8B949E">Latency: 208.38s → 128.09s (-38.5%) · Input Tokens: -55%</text>
+
+    <text x="22" y="196" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="12" font-weight="600" fill="#F0F6FC">Project B (Python CLI Delivery · /100)</text>
+    <rect x="22" y="206" width="220" height="14" rx="4" fill="#4B5563"/>
+    <text x="250" y="217" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" fill="#8B949E">R1 Initial: 76 (after fix→pass)</text>
+    <rect x="22" y="226" width="275" height="14" rx="4" fill="#FAFAFA"/>
+    <text x="305" y="237" font-family="-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="700" fill="#F0F6FC">R2 First-Pass: 95 (0 rework)</text>
+
+    <rect x="22" y="256" width="403" height="48" rx="6" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+    <text x="32" y="275" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="11" fill="#F0F6FC">Rework Rate: R1 (1 rework/proj) → <tspan font-weight="700" fill="#22C55E">R2 (0 rework, 16/16 unittest)</tspan></text>
+    <text x="32" y="293" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="10.5" fill="#8B949E">Measured on internal full edition prior to public beta cognitive isolation.</text>
+  </g>
+</svg>

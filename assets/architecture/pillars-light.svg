@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="954" height="350" viewBox="0 0 954 350" role="img" aria-label="QY Workspace Six Core Pillars">
+  <rect width="954" height="350" rx="14" fill="#FFFFFF"/>
+  <g transform="translate(20,20)">
+    <rect width="294" height="146" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="16" y="16" width="210" height="22" rx="6" fill="#E2E8F0"/>
+    <text x="26" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#0F172A">01 · COGNITIVE ENGINEERING</text>
+    <text x="16" y="64" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#0F172A">主 AI 认知中枢</text>
+    <text x="16" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">Default read-only mode, intent routing,</text>
+    <text x="16" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">prompt budgets &amp; injection isolation</text>
+  </g>
+  <g transform="translate(330,20)">
+    <rect width="294" height="146" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="16" y="16" width="210" height="22" rx="6" fill="#E2E8F0"/>
+    <text x="26" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#0F172A">02 · DIGITAL EMPLOYEES</text>
+    <text x="16" y="64" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#0F172A">专业员工培养</text>
+    <text x="16" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">Scoped role SOPs, 3-tier exam scoring,</text>
+    <text x="16" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">isolated trial task &amp; published gate</text>
+  </g>
+  <g transform="translate(640,20)">
+    <rect width="294" height="146" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="16" y="16" width="210" height="22" rx="6" fill="#E2E8F0"/>
+    <text x="26" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#0F172A">03 · KNOWLEDGE ENGINEERING</text>
+    <text x="16" y="64" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#0F172A">知识与经验积累</text>
+    <text x="16" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">Structured project drawers, read-only</text>
+    <text x="16" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">manual.md guard &amp; workflow memory</text>
+  </g>
+  <g transform="translate(20,185)">
+    <rect width="294" height="146" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="16" y="16" width="210" height="22" rx="6" fill="#E2E8F0"/>
+    <text x="26" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#0F172A">04 · NATIVE AGENT RUNTIMES</text>
+    <text x="16" y="64" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#0F172A">原生工具协作</text>
+    <text x="16" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">BYO local tools (agy, codex, dsh,</text>
+    <text x="16" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">WorkBuddy handoff) with 0 credential leak</text>
+  </g>
+  <g transform="translate(330,185)">
+    <rect width="294" height="146" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="16" y="16" width="210" height="22" rx="6" fill="#E2E8F0"/>
+    <text x="26" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#0F172A">05 · DURABLE EXECUTION</text>
+    <text x="16" y="64" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#0F172A">可靠执行引擎</text>
+    <text x="16" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">SQLite WAL leases, external intents,</text>
+    <text x="16" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">daemon crash recovery &amp; lock guards</text>
+  </g>
+  <g transform="translate(640,185)">
+    <rect width="294" height="146" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="16" y="16" width="210" height="22" rx="6" fill="#E2E8F0"/>
+    <text x="26" y="31" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.04em" fill="#0F172A">06 · TRUSTED DELIVERY</text>
+    <text x="16" y="64" font-family="-apple-system,BlinkMacSystemFont,PingFang SC,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#0F172A">可信审核与交付</text>
+    <text x="16" y="94" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">OS kernel Seatbelt sandbox, v1/v2 diff,</text>
+    <text x="16" y="114" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" fill="#64748B">SHA-256 terminal human sign-off</text>
+  </g>
+</svg>

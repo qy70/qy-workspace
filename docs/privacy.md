@@ -1,25 +1,18 @@
-# Privacy & Data Handling / 隐私与数据边界说明
+# Privacy & Data Boundary / 隐私与数据边界
 
-## 1. Local Data Directories on Your Mac
-When you run **QY Workspace**, all configuration, databases, and logs created by the app reside locally under your user account:
-- `~/Library/Application Support/QY Workspace/`
-  - `06_运行数据/config.json` — tool settings & workspace layout references
-  - `06_运行数据/项目注册/` — registered project manifests
-  - `03_智能体资产/` — starter Skills, workflow definitions, prompts
-  - `data/workbench.db` — local SQLite WAL ledger (`runs`, `approvals`, `run_events`, knowledge index)
-  - `data/_web.log`, `data/_daemon.log` — local loopback service logs
-- **Bound Project Directories**: Only the isolated folders you explicitly register when creating projects.
+## 1. Local Storage on Your Mac
+- **Application data directory:** `~/Library/Application Support/QY Workspace/`
+  - Stores seeded starter config (`06_运行数据/config.json`), prompts/skills/pipelines (`03_智能体资产/`), SQLite database (`data/workbench.db`), task logs/briefs (`data/`), and local service logs (`_web.log`, `_daemon.log`).
+- **Bound project folders:** Only the isolated directories you explicitly bind when creating projects.
 
-## 2. Telemetry & Network Requests
-- **No remote product telemetry or analytics** are built into `QY Workspace` (`v2.1.0-beta.1`).
-- **Offline Walkthrough Mode:** Makes **zero** model calls and **zero** external network requests.
-- **Web UI:** Served exclusively over `http://127.0.0.1:8765` with zero external CDN/font/script fetches.
+## 2. Telemetry & Network Behavior
+- **Zero built-in product telemetry or analytics** inside `QY Workspace`.
+- **Offline 10-step walkthrough** runs with **zero model calls and zero network requests**.
+- **Local Web UI** serves self-contained assets over `127.0.0.1:8765` with zero external CDN fetches.
 
-## 3. Data Shared During Real AI Execution Turns
-- Launching a real AI turn (Main AI chat or executing a workflow stage) is **not** offline: **QY Workspace** passes your selected prompt, stage instructions, and bounded project context files to whichever external AI tool (`agy`, `codex`, `dsh`, etc.) you chose to invoke on that turn.
-- Data transmitted to that vendor is governed by your own account, plan, and vendor privacy policy.
-- Always authorize tool execution intentionally and avoid binding folders containing sensitive secrets or unrelated personal data.
+## 3. Data Sent During Real AI Turns
+- Selecting a connected AI tool and clicking Send in Main AI or running a workflow stage sends your prompt, assembled project context, and system cognitive rules via your local CLI (`agy`, `codex`, `dsh`, etc.) to that AI provider under **your own account and vendor terms**.
+- Do not bind folders containing sensitive secrets for initial testing.
 
-## 4. Credential Safety & Logs
-- Tool probes inspect executable existence and auth status flags only—plaintext API keys, passwords, and raw OAuth credentials are **never** collected, persisted in `workbench.db`, or uploaded.
-- Before sharing any diagnostic snippet on GitHub Issues, redact `/Users/<username>` paths and inspect for accidental workspace text.
+## 4. Credential Handling
+- Tool readiness probes check executable existence and auth status markers only; plaintext API keys and OAuth tokens are never ingested into `workbench.db` or uploaded by QY Workspace.

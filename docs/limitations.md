@@ -1,16 +1,17 @@
-# Current Limitations / 当前已知边界与限制
+# Current Limitations & Verification Scope / 当前已知边界与限制
 
-`v2.1.0-beta.1` is an early **Public Beta**. Please review these verified boundaries before adopting it in daily workflows:
+`QY Workspace` is an early **Public Beta**. Review every verified limitation before use:
 
-1. **macOS Apple Silicon Only (`macOS 13.0+`, `arm64`)**:
-   - Intel Macs (`x86_64`), Windows, and Linux are unsupported in this beta.
-2. **Ad-Hoc Signed (Not Apple Notarized)**:
-   - Distributed without a paid Apple Developer ID certificate. First launch requires **System Settings → Privacy & Security → Open Anyway** ([docs/installation.md](installation.md)).
-3. **Bring Your Own AI Tools & Quotas**:
-   - At least one supported CLI tool must be installed & signed in locally for real tasks (`agy`, `codex`, `dsh`). WorkBuddy desktop runs via manual handoff (`L1`), and Claude Code / Kimi / GLM currently surface readiness probing (`L0`) rather than automated Seatbelt worker orchestration.
-4. **Generic Starter Pack Scope**:
-   - Domain-specific third-party lexicons (such as `xhs-note-compliance`) are intentionally omitted from the public beta installer; only generic collaboration roles (`midplatform-director`, `cn-trend-researcher`, `retro-archivist`) and generic workflows (`new_project`, `general_delivery`) are bundled.
-5. **External Stranger Validation (`A17`) Not Yet Completed**:
-   - Automated engineering, Seatbelt isolation, and end-to-end checks passed on baseline `b811c9598aabf5b3`, while structured testing with 5 external first-time users remains **`NOT_RUN`** prior to beta launch.
+1. **OS Verification Scope (`arm64` Only)**:
+   - Compiled with minimum binary targets `macOS 13.0` (`WorkbenchApp`) / `macOS 11.0` (`python3.11`), for **Apple Silicon (`arm64`) only**.
+   - **Physically verified only on `macOS 26.6` (`arm64`).** `macOS 13.0–15.x` and independent third-party Macs have **not** yet been physically verified.
+2. **Ad-Hoc Signed (Not Apple-Notarized)**:
+   - Public beta builds require one-time **System Settings → Privacy & Security → Open Anyway** authorization.
+3. **Public Beta vs. Private Full Edition Cognitive Scope**:
+   - To keep private R&D assets protected, public beta builds replace internal methodology masters with public-risk-acceptable guides (`11.50 / 12` vs `11.80 / 12` private control across 10 paired tasks, `0` critical fails).
+   - QY Workspace makes no claim that locally stored starter assets inside `.app` are impossible to extract.
+4. **External 5-Stranger Validation (`A17`) Remains `NOT_RUN`**.
+5. **Bring Your Own Official AI CLI Accounts**:
+   - Real AI turns depend on user-installed, user-paid official CLI accounts (`agy`, `codex`, `dsh`); network/proxy instability (such as HTTP/2 `EOF` errors from upstream endpoints) is governed by the user's CLI/network environment.
 6. **Single-User Local Desktop Focus**:
-   - Designed for single-machine local collaboration (`127.0.0.1`), not multi-tenant team servers or concurrent remote access.
+   - Runs as a single-user local host (`127.0.0.1:8765`), not a multi-tenant cloud server.

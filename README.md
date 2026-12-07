@@ -2,10 +2,12 @@
   <img src="assets/brand/brand-icon.png" alt="QY Workspace" width="88" height="88">
 </p>
 
-<h1 align="center">QY Workspace</h1>
+<h1 align="center">QY WORKSPACE</h1>
 
 <p align="center">
-  <strong>From Using AI to Organizing AI — a local-first macOS desktop workspace for your native AI CLI tools.</strong>
+  <strong>Build your own AI organization.</strong><br>
+  One workspace. Multiple AI tools. Specialized employees. Persistent knowledge.<br>
+  <em>From using AI to organizing AI — for macOS Apple Silicon.</em>
 </p>
 
 <p align="center">
@@ -13,21 +15,33 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.1"><img src="https://img.shields.io/badge/release-v2.1.0--beta.1-18181b?style=flat-square" alt="Release v2.1.0-beta.1"></a>
-  <img src="https://img.shields.io/badge/platform-macOS%20Apple%20Silicon-27272a?style=flat-square" alt="macOS Apple Silicon">
+  <a href="https://github.com/qy70/qy-workspace/releases">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/brand/download-macos-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/brand/download-macos-light.svg">
+      <img src="assets/brand/download-macos-dark.svg" alt="Installer Under Maintenance — v2.1.0-beta.2 In Independent Verification" width="360" height="62">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/qy70/qy-workspace/releases"><img src="https://img.shields.io/badge/installer-maintenance%20(beta.2%20pending)-3f3f46?style=flat-square" alt="Installer Under Maintenance"></a>
+  <img src="https://img.shields.io/badge/verified%20on-macOS%2026.6%20(arm64%2C%20min%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Free%20Public%20Beta%20(Proprietary)-27272a?style=flat-square" alt="License Free Public Beta"></a>
   <a href="https://ssrqy.cn"><img src="https://img.shields.io/badge/website-ssrqy.cn-2f6fed?style=flat-square" alt="Website ssrqy.cn"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases">Download macOS Beta (DMG)</a> &nbsp;·&nbsp;
-  <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
+  <a href="#six-core-pillars">Six Pillars</a> &nbsp;·&nbsp;
+  <a href="#real-business-workflows">Business Workflows</a> &nbsp;·&nbsp;
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#verified-engineering-benchmarks">Benchmarks</a> &nbsp;·&nbsp;
+  <a href="#development-timeline">R&amp;D Timeline</a> &nbsp;·&nbsp;
+  <a href="#quick-start">Installation Status</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">Discussions</a>
 </p>
 
-> **Distribution Notice:** This repository hosts official public beta installers, architecture notes, documentation, and issue tracking for **QY Workspace** (Free Public Beta, proprietary core). It does not publish core source code or private knowledge assets.
+> **Maintenance & Distribution Notice (`2026-12-07`):** The `v2.1.0-beta.1` installer assets have been temporarily taken offline while we complete release-quality, starter-asset isolation, and third-party license packaging adjustments. Candidate **`v2.1.0-beta.2`** is currently undergoing independent verification prior to release gating. Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md).
 
 ---
 
@@ -35,136 +49,136 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/workspace-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/screenshots/workspace-light.png">
-    <img src="assets/screenshots/workspace-dark.png" alt="QY Workspace Console Interface — Read-Only Planning and Explicit Dispatch" width="100%">
+    <img src="assets/screenshots/workspace-dark.png" alt="QY Workspace Console Interface — Read-Only Cognitive Center and Project Scoped Context" width="100%">
   </picture>
 </p>
 
+*(Official guided demo GIFs and full end-to-end walkthrough video clips are scheduled for P02 after final `beta.2` release sign-off.)*
+
 ---
 
-## Why QY Workspace? — From Using AI to Organizing AI
+<h2 id="six-core-pillars">Why QY Workspace? — From Using AI to Organizing AI</h2>
 
-Most power users already pay for multiple AI tools, yet still waste time copying context across separate chat tabs, re-explaining project constraints, manually dispatching follow-ups, and losing track of which draft passed review.
+Most power users already subscribe to multiple AI tools, yet still work in scattered chat tabs—re-explaining project goals, watching models edit unintended files, and losing proven methods between tasks. QY Workspace turns individual models into a structured AI organization built on **six core pillars**:
 
-| Traditional Ad-Hoc Usage | QY Workspace |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/pillars-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/architecture/pillars-light.svg">
+    <img src="assets/architecture/pillars-dark.svg" alt="Six Core Pillars: Cognitive Engineering, Digital Employees, Knowledge Engineering, Native Runtimes, Durable Execution, Trusted Delivery" width="100%">
+  </picture>
+</p>
+
+| Traditional Scattered Prompts | QY Workspace AI Organization |
 | --- | --- |
-| Scattered tabs — re-explaining goals, rules, and context in every thread | **Project-scoped isolation** — structured knowledge drawers (`manual.md` permanently read-only) & workflow memory |
-| Implicit mutations — agents read unrelated directories or edit files unprompted | **Read-only by default** — Main AI plans safely first; file edits & task dispatch require explicit one-turn confirmation |
-| Agent–model lock-in — prompts, capabilities, and CLI tools tangled together | **Role–runtime decoupling** — certified specialist roles & Skills remain portable even when switching underlying models |
-| Unverified completion — drafts or partial handoffs mistaken for finished work | **Auditable final approval** — every deliverable carries staging commits, SHA-256 receipts, and versioned human sign-off |
+| Re-explaining background in every new tab | **Main AI Cognitive Center**: default read-only modes (**Smart Judge / Discuss / Research / Plan**) assemble bounded project drawers before any edit is authorized |
+| Unverified generalist bots doing ad-hoc work | **Digital Employee Cultivation**: specialized roles paired with scoped Skill SOPs, 3-tier exam gates, isolated trial tasks, and published certification |
+| Knowledge lost in ephemeral chat histories | **Knowledge Engineering**: permanently read-only `manual.md` redlines plus post-approval `notes.md` & `workflow_memory` compounding across rounds |
+| Vendor lock-in & fragile background runs | **Decoupled Native Runtimes + Durable Engine**: coordinates BYO local tools (`agy`, `codex`, `dsh`, WorkBuddy handoff) over SQLite WAL leases and OS kernel `sandbox-exec` isolation |
+| Drafts mistaken for finished deliverables | **Trusted Delivery Loop**: staging commits, `v1` rejection & targeted revision feedback, `v2` diff review, and SHA-256 terminal human sign-off |
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/architecture-team-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/screenshots/architecture-team-light.png">
-    <img src="assets/screenshots/architecture-team-dark.png" alt="Three-Tier Collaboration Model — User, Main AI, Specialist Roles, and Human Approval" width="92%">
+    <img src="assets/screenshots/architecture-team-dark.png" alt="Three-Tier Collaboration Model — User Goal, Main AI Cognitive Center, Certified Employees, and Human Approval" width="92%">
   </picture>
 </p>
 
 ---
 
-## Core Capabilities
+<h2 id="real-business-workflows">Three Built-In Business Workflow Patterns</h2>
 
-### 1. Read-Only Planning & Single-Turn Execution Grants
-Every conversation in Main AI defaults to read-only modes (**Smart Judge / Discuss / Research / Plan**). Switching to **Authorized Execution** opens an explicit confirmation modal before emitting a short-lived execution grant—ensuring planning conversations never silently alter project directories.
+### 1. Engineering Delivery & Regression Assurance
+- **Scenario:** Delivering CLI tools, backend modules, or isolated patches without cross-repo drift.
+- **Workflow Loop:** Main AI aligns scope read-only (`Plan`) → grants single-turn execution to stage workers running inside **OS kernel-enforced macOS Seatbelt (`sandbox-exec`)** → delivers code + `unittest` evidence into isolated staging → human reviews `v1` or rejects back to exact failing stage → round 2 reuses recorded specs in `notes.md` with zero rework.
 
-### 2. Certified Specialist Roles Decoupled from Runtimes
-Instead of bundling prompts directly into one model vendor, QY Workspace separates **Digital Employees** (responsibility boundaries + evaluation records), **Skills** (reusable methodologies loaded on demand), and **Execution Runtimes** (your locally installed CLI tools).
+### 2. Deep Industry & Competitive Research
+- **Scenario:** Multi-source desktop/CLI intelligence gathering where freshness dates and source citations cannot be hallucinated.
+- **Workflow Loop:** `midplatform-director` audits existing project knowledge and freshness windows first (skipping external search when sufficient) → emits self-contained search briefs (`search_brief.md`) → `cn-trend-researcher` returns dated primary findings (`research.md`) + effective search patterns → `retro-archivist` updates searchable project memory after sign-off.
 
-### 3. Hardware-Enforced macOS Seatbelt Isolation & Staging Commits
-Background stage workers run inside macOS `sandbox-exec` profiles (`confined_command`) that permit writes only within isolated task staging/outbox paths and block reads to unrelated private projects or raw SQLite internals. Approved files are verified by SHA-256 before moving into formal artifacts, with `notes.md` and `workflow_memory` updated only after `boss_review` sign-off.
-
-### 4. Structured Cross-Tool Handoffs & 3-Minute Offline Walkthrough
-When switching between automatic CLI tools and desktop-only assistants, QY Workspace generates desensitized Markdown handoff bundles scoped to your project. First-time users can also run a **10-step offline interactive demo** (**zero model calls, zero network fetches, zero writes to real projects**) covering planning, v1 rejection, diff review, v2 approval, and experience confirmation.
+### 3. Content & Operations Multi-Stage Production
+- **Scenario:** Repeatable creative/editorial production with strict brand redlines (`manual.md`) and versioned human QA.
+- **Workflow Loop:** Project draws brand tone and prohibited rules solely from read-only `manual.md` → drafting/visual workers produce `v1` → human reviewer sends pinpoint revision feedback (`target_stage`) without restarting upstream work → approved `v2` locks final SHA-256 receipt before archiving reusable templates.
 
 ---
 
-## Architecture
+<h2 id="architecture">Architecture & Native Tool Ecosystem</h2>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/architecture-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/architecture/architecture-light.svg">
-    <img src="assets/architecture/architecture-dark.svg" alt="QY Workspace Four-Layer Technical Architecture" width="100%">
+    <img src="assets/architecture/architecture-dark.svg" alt="QY Workspace Four-Layer Architecture" width="100%">
   </picture>
 </p>
 
-1. **Native Desktop Shell (`WorkbenchApp`, Swift + WebKit)**: Lightweight arm64 host window launching and supervising the local service cleanly with zero external CDN dependencies.
-2. **Cognitive Assembly & Methodology Layer**: Classifies task intent, respects controlled prompt budgets, and prevents prompt-injection privilege escalation.
-3. **Execution Engine & Approval State Machine (`SQLite` + Run Events)**: Tracks fenced worker attempts, two-phase staging commits, crash recovery, strict single-task final approval (`_verify_real_task_final_completion`), and project directory bidirectional containment checks.
-4. **Seatbelt Sandbox & Local Adapters**: Probes only tool readiness/login existence (never exfiltrating user credentials) and enforces strict OS-level directory boundaries.
+1. **Native Desktop Shell (`WorkbenchApp`, Swift + WebKit)**: Lightweight `arm64` host window supervising the local loopback service (`127.0.0.1:8765`) with zero external CDN dependencies.
+2. **Main AI Cognitive Assembly & Read-Only Guard**: Classifies task intent, enforces bounded prompt budgets, and prevents prompt-injection privilege escalation across project boundaries.
+3. **Execution Engine & Approval State Machine (`SQLite` WAL + `FTS5` + Run Events)**: Manages fenced worker attempts, crash recovery, strict terminal completion (`_verify_real_task_final_completion`), and bidirectional directory containment checks (`HTTP 400`).
+4. **OS Kernel Seatbelt Sandbox & Local BYOT Adapters**: Uses Apple's built-in **macOS Seatbelt (`sandbox-exec`)** at the OS kernel layer to block unauthorized reads/writes, while probing only local binary/login existence (never exfiltrating keys).
 
----
-
-## Supported Native AI Tools (Bring Your Own Tools)
-
-QY Workspace connects to tools you already install and authenticate locally. **Free Public Beta does not bundle third-party models, resell subscriptions, or cover API usage fees.** All real turns run on your own accounts under vendor terms.
-
+### Bring Your Own AI Tools (Zero Resold Subscriptions)
 | Tool | Readiness Tier | Verified Integration Scope | User Setup Required |
 | --- | --- | --- | --- |
-| **Antigravity (`agy` / Gemini)** | `L3` Full Auto CLI | Read-only planning, streaming progress (`stream-json`), isolated stage worker execution | Official client installed & signed in locally |
-| **Codex (`codex`)** | `L3` / App Server & CLI | Full-auto execution, interrupt, session stream (*App Server / CLI transport selectable*) | Official OpenAI Codex CLI installed & authenticated |
-| **DeepSeek (`dsh`)** | `L2` CLI Auto Dispatch | Isolated task dispatch and text execution when credentials are present | Official DeepSeek CLI configured locally |
-| **WorkBuddy (CN Desktop)** | `L1` Manual Handoff | Generates desensitized project-scoped handoff packets for manual paste/return | Desktop app installed (no auto sandbox CLI dispatch) |
-| **Claude Code / Kimi / GLM** | `L0` Probe Ready | Local installation & login detection cleanly displayed; configure before dispatch | Requires official CLI installation & authentication |
+| **Antigravity (`agy` / Gemini)** | `L3` Full Auto CLI | Read-only Main AI planning, real-time `stream-json`, Seatbelt-isolated worker execution | Official client installed & signed in locally |
+| **Codex (`codex`)** | `L3` App Server & CLI | Background execution, cancellation, session stream (*App Server / CLI transport selectable*) | Official OpenAI Codex CLI installed & authenticated |
+| **DeepSeek (`dsh`)** | `L2` CLI Auto Dispatch | Isolated stage dispatch and structured text delivery when local credentials exist | Official DeepSeek CLI configured locally |
+| **WorkBuddy (CN Desktop)** | `L1` Manual Handoff | Exports sanitized project-scoped Markdown handoff bundles for manual return | Desktop app installed (no unattended sandbox CLI dispatch) |
+| **Claude Code / Kimi / GLM** | `L0` Probe Ready | Local executable & login readiness cleanly surfaced; configure before dispatch | Official CLI installation & authentication required |
 
 ---
 
-## Verified Engineering Benchmarks
+<h2 id="verified-engineering-benchmarks">Verified Benchmarks: Public Beta vs. Private Full Edition</h2>
 
-All figures below come from isolated synthetic/sandbox evaluation runs recorded in our test suites and verification reports—presented strictly with their test conditions so evaluators can judge both gains and limits honestly.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture/benchmarks-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/architecture/benchmarks-light.svg">
+    <img src="assets/architecture/benchmarks-dark.svg" alt="Public Beta Cognitive Comparison and Private Edition Historical Benchmarks" width="100%">
+  </picture>
+</p>
 
-| Suite | Scope & Conditions | Key Observed Results |
+To avoid misleading users, **Public Beta Edition** measurements (using trimmed, public-risk-acceptable capability guides) are reported separately from **Private Full Edition** historical benchmarks:
+
+| Suite & Edition | Scope & Conditions | Key Observed Results |
 | --- | --- | --- |
-| **C1/C2 Blinded Cognitive Eval** | `agy 1.5.19` (`gemini-4-hydrogen-medium`), blind-scored by independent `gemini-4-neon-medium` on 12 dev + 8 unseen holdout tasks | Dev score: **`9.42 -> 11.58 / 12`**, efficiency **`1.08 -> 1.92`**; Unseen holdout: **`7.50 -> 12.00 / 12`**; Critical cross-repo violations: **`3 -> 0`** |
-| **F05 Token Calibration** | 20 real sandboxed `agy_cli` runs measuring uncontrollable CLI host system overhead | Observed CLI host overhead **`P50 = 16,577` / `P90 = 20,206` tokens** (safety margins adjusted dynamically rather than claiming hard global token caps) |
-| **F06 Mac Hardware Seatbelt** | Physical Apple Silicon host verifying `sandbox-exec`, daemon hard-kill recovery, and backup portability | Kernel `Operation not permitted` confirmed on unauthorized read/write; 2/2 crash recovery; cross-location restore integrity verified |
-| **F07 Two-Round Reuse Loop** | Two isolated multi-stage projects (`overseas_ai_freelance` & `real_sw_delivery`), automated trial approval script | Rework count **`1 -> 0`** in Round 2; Project A latency **`208.38s -> 128.09s`** (score `68 -> 90`), Project B score **`76 -> 95`** with full `unittest` pass |
-| **P01-R3 E2E Baseline (`b811c9598aabf5b3`)** | **18/18** core Python suites + **9/9** JS UI tests + real isolated `gemini-4-hydrogen` task (`T1207-133930-5b927e76beec`) | Strict directory isolation (`HTTP 400`), real approval + SHA-256 binding, and post-approval retro archive (`notes.md`) verified end-to-end |
+| **Public Beta Cognitive Comparison** *(Public Beta Edition)* | `10` paired cases spanning all 6 cognitive/safety categories via `agy` (`gemini-4-hydrogen-medium`), blind-scored by `gemini-4-neon-medium` | **Private Full:** **`11.80 / 12`** (`10/10`, `0` critical fails)<br>**Public Beta:** **`11.50 / 12`** (`10/10`, **`0` critical fails**, Intent `2.0`, Control `2.0`, delta **`-0.30`**; initial 4-way batch hit 1 HTTP/2 EOF network error on `M01` giving `10.30/12`, `12/12` on HTTP/1.1 retry) |
+| **Private Full C1/C2 Reference** *(Internal Full Edition Only)* | `agy 1.5.19` (`gemini-4-hydrogen-medium`), blind-scored (`12` dev + `8` unseen holdout tasks) | Dev mean: **`9.42 → 11.58 / 12`**; Unseen holdout: **`7.50 → 12.00 / 12`**; Critical violations: **`3 → 0`** |
+| **F05 CLI Host Overhead Estimation** | `20` isolated `agy_cli` runs; difference-based estimation (reported tokens minus prompt budget) | Estimated host overhead **`P50 = 16,577` / `P90 = 20,206` tokens**; informs dynamic safety margins |
+| **F06 OS Kernel Seatbelt & Recovery** | Apple Silicon Mac verifying `sandbox-exec`, daemon `SIGKILL` recovery, and cross-location restore | Unauthorized cross-dir read/write blocked (`Operation not permitted`); `2/2` crash recovery passed |
+| **F07 Two-Round Reuse Loop** *(Private Baseline)* | Two isolated multi-stage projects, scripted human checkpoints | **Project A:** `68 → 92 → R2 90` (`0` rework, latency `-38.5%`, `-55%` input tokens)<br>**Project B:** `76 → pass → R2 95` (`0` rework, `16/16 unittest`) |
 
-> *Honest limitation:* Controlled benchmarks reflect single-CLI test conditions rather than universal guarantees across third-party model versions. **Independent external stranger trials (`A17` / 5 users) remain `NOT_RUN` prior to public beta launch.**
-
----
-
-<h2 id="quick-start">Quick Start (macOS Apple Silicon)</h2>
-
-### Requirements
-- **OS & Architecture**: **macOS 13.0 Ventura or later** on **Apple Silicon (`arm64`)** only
-- **Tools**: At least **one** supported official AI CLI tool installed & signed in locally (or explore immediately via the **3-minute offline interactive walkthrough** with zero model calls)
-
-### Install & Verify (`v2.1.0-beta.1`)
-1. Download `QY-Workspace-2.1.0-beta.1-arm64.dmg` and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.1).
-2. Verify checksum integrity before mounting:
-   ```bash
-   shasum -a 256 -c SHA256SUMS.txt --ignore-missing
-   ```
-3. Open the DMG and drag **QY Workspace.app** into `/Applications/`.
-4. Launch **QY Workspace**:
-   - Step through the **6-screen onboarding** (choose Light/Dark theme and probe local CLI readiness), **or** click **Try Offline Walkthrough (Zero Model Calls)**.
-   - Bind an isolated folder outside internal app directories when creating your first real project.
-
-> **Gatekeeper Note (Ad-Hoc Signed Public Beta):** This beta binary uses local ad-hoc signing (`codesign --sign -`) and is **not Apple-notarized**. On first open, open **System Settings → Privacy & Security → Open Anyway** for **QY Workspace** (do **not** use `sudo` or disable Gatekeeper). See [docs/installation.md](docs/installation.md) for step-by-step instructions.
+> **Honest Verification Boundaries:** **1)** **5-user external stranger usability testing (`A17`) remains `NOT_RUN`**. **2)** **Compatibility Scope:** Mach-O targets are built with `minos 13.0` (`WorkbenchApp`) / `minos 11.0` (`arm64`), and physically verified so far ONLY on **`macOS 26.6` (Apple Silicon `arm64`)**; **`macOS 13.0–15.x` and external third-party Macs remain physically untested**. **3)** **Local Assets:** Public-beta starter templates inside `.app/Contents/Resources/seed/` are written specifically for public release; local machine files can always be inspected on disk and QY Workspace makes no claim that local starter assets are unextractable.
 
 ---
 
-## Privacy & Local-First Boundary
+<h2 id="development-timeline">Authentic R&amp;D Timeline</h2>
 
-- **Local Storage by Default**: Project knowledge bases, SQLite state, task history, and onboarding preferences stay on your Mac under standard user application support directories—no remote telemetry is enabled by default.
-- **Not Strictly Offline During Real AI Turns**: Selecting a connected tool and clicking **Send** transmits your selected prompt and bound project context to that external AI vendor under your own account terms.
-- **Zero Credential Harvesting**: Tool probes check only local binary/auth existence—plain credentials, tokens, and session secrets are never collected or uploaded.
-- **Vulnerability Disclosure**: Please do **not** open public Issues for security bugs or log snippets containing secrets. See [SECURITY.md](SECURITY.md) for private reporting.
+Internal R&amp;D dates below come directly from the engineering handoff ledger and are explicitly separated from the first public GitHub release date:
 
----
-
-## Feedback, Roadmap & Website
-
-- **Website**: [ssrqy.cn](https://ssrqy.cn) *(dedicated QY Workspace showcase & download hub coming next phase)*
-- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/qy70/qy-workspace/issues)
-- **Community Q&A & Workflows**: [GitHub Discussions](https://github.com/qy70/qy-workspace/discussions)
-- **Known Limitations**: [docs/limitations.md](docs/limitations.md) · **Troubleshooting**: [docs/troubleshooting.md](docs/troubleshooting.md)
+| Date | Phase | Milestone Summary |
+| --- | --- | --- |
+| `2026-11-29` | Internal R&amp;D (`V2.0`) | Independent architecture audit, 16 hard-gate fixes, OS kernel `sandbox-exec` agent confinement, Main AI 4-step progressive console |
+| `2026-12-04` | Internal R&amp;D (`V2.0`) | Versioned artifact snapshots, isolated trial execution, single-task cross-location backup/restore |
+| `2026-12-05` | Internal R&amp;D (`V2.0`) | Native macOS Swift+WebKit host (`WorkbenchApp`), persistent event ledger, interactive canvas |
+| `2026-12-06` | Internal R&amp;D (`V2.1`) | Leased execution engine (`R01–R06`), 3-tier exam gates (`F01–F08`), blinded `V1.2` cognitive calibration (`C0–C4`), release quality hardening |
+| `2026-12-07` *(AM)* | Internal R&amp;D (`P01-R3`) | 6-screen minimalist onboarding, 10-step offline interactive demo, bidirectional directory isolation (`HTTP 400`), frozen baseline `b811c9598aabf5b3` |
+| `2026-12-07T07:15Z` | **First Public GitHub Release** | Created `qy70/qy-workspace` and published initial `v2.1.0-beta.1` pre-release; followed by independent R8 audit takedown & `v2.1.0-beta.2` candidate verification |
 
 ---
 
-## License
+<h2 id="quick-start">Installation Status (Under Maintenance)</h2>
 
-Copyright © 2026 QY Workspace (`qy70`).  
-**QY Workspace** is distributed under a **Free Public Beta proprietary license** — free to install and evaluate during Public Beta, with redistribution, reverse engineering, and unauthorized commercial resale prohibited. Optional examples and third-party notices are documented separately in [LICENSE.md](LICENSE.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+1. **Installer Temporarily Paused:** `v2.1.0-beta.1` DMG downloads have been taken down while **`v2.1.0-beta.2`** undergoes independent DMG verification (dual cognitive asset isolation, `general_delivery.json` workflow fix, certified starter `_exams/` bundle, unified `qy-hub` CLI entrypoint, and full third-party license packaging).
+2. Watch [GitHub Releases](https://github.com/qy70/qy-workspace/releases) or [Discussions](https://github.com/qy70/qy-workspace/discussions) for the signed `v2.1.0-beta.2` release announcement and `SHA256SUMS.txt`.
+3. Once released, installation remains strictly local on Apple Silicon macOS with **Gatekeeper Open Anyway** required for ad-hoc signed builds ([Installation Guide](docs/installation.md)).
+
+See full guides: [Installation](docs/installation.md) · [Quick Start](docs/quick-start.md) · [Agent Setup](docs/agent-setup.md) · [Privacy](docs/privacy.md) · [Limitations](docs/limitations.md) · [Troubleshooting](docs/troubleshooting.md)
+
+---
+
+## License & Security
+
+- **License:** Copyright © 2026 QY Workspace (`qy70`). Free Public Beta proprietary software ([LICENSE.md](LICENSE.md)); complete third-party component notices (`CPython 3.11.18`, `python-build-standalone 20261201`, OpenSSL `3.5.10`, SQLite `3.54.1`, Expat, bzip2, XZ, libffi, mpdecimal) in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+- **Security Reporting:** Report vulnerabilities privately via [SECURITY.md](SECURITY.md).
