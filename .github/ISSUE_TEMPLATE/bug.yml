@@ -1,0 +1,52 @@
+name: Bug Report / 问题反馈
+description: Report a reproducible bug in QY Workspace using sanitized information.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Please remove API keys, private file paths (`/Users/...`), and proprietary documents before submitting.
+        For security vulnerabilities, use **Security Vulnerability (Private)** instead of a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: Release Tag / 安装包版本
+      placeholder: "v2.1.0-beta.1"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: macOS Version & Chip / 系统版本与芯片
+      placeholder: "macOS 15.2 / Apple M2"
+    validations:
+      required: true
+  - type: input
+    id: runtime
+    attributes:
+      label: Connected AI Tool & Version (if applicable) / 本机 AI 工具与版本
+      placeholder: "e.g., agy 1.5.19 / codex / Offline Walkthrough"
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce / 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs Actual Behavior / 预期与实际结果
+    validations:
+      required: true
+  - type: textarea
+    id: sanitized
+    attributes:
+      label: Sanitized Error Message or Check (optional) / 脱敏报错信息
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Privacy Check / 隐私确认
+      options:
+        - label: I confirm I removed credentials, tokens, and private project files.
+          required: true

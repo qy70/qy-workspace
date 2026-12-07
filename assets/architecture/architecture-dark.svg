@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="QY Workspace Four-Layer Architecture Dark">
+  <rect width="960" height="440" rx="14" fill="#101010" stroke="#2a2a2e"/>
+  <text x="480" y="34" text-anchor="middle" fill="#a1a1aa" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="11.5" font-weight="600" letter-spacing="2">QY WORKSPACE · FOUR-LAYER ARCHITECTURE</text>
+
+  <!-- Layer 1 -->
+  <rect x="36" y="54" width="888" height="72" rx="10" fill="#161618" stroke="#2f2f35"/>
+  <text x="58" y="80" fill="#71717a" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="11" font-weight="600">LAYER 1 · NATIVE DESKTOP &amp; ZERO-CDN UI</text>
+  <rect x="58" y="90" width="260" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="188" y="107" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" font-weight="600">WorkbenchApp (Swift + WebKit · arm64)</text>
+  <rect x="334" y="90" width="280" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="474" y="107" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">6-Screen Onboarding &amp; 10-Step Offline Demo</text>
+  <rect x="630" y="90" width="272" height="26" rx="5" fill="#101010" stroke="#2f6fed"/>
+  <text x="766" y="107" text-anchor="middle" fill="#93c5fd" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12" font-weight="600">Single-Turn Explicit Dispatch Modal</text>
+
+  <!-- Arrow 1->2 -->
+  <path d="M480 128v16m0 0-4-4m4 4 4-4" stroke="#52525b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Layer 2 -->
+  <rect x="36" y="148" width="888" height="72" rx="10" fill="#161618" stroke="#2f2f35"/>
+  <text x="58" y="174" fill="#71717a" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="11" font-weight="600">LAYER 2 · COGNITIVE ASSEMBLY &amp; DECOUPLED ASSETS</text>
+  <rect x="58" y="184" width="260" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="188" y="201" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Read-Only Intent Router &amp; Injection Guard</text>
+  <rect x="334" y="184" width="280" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="474" y="201" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Certified Digital Employees &amp; On-Demand Skills</text>
+  <rect x="630" y="184" width="272" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="766" y="201" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Cross-Tool Desensitized Handoff Bundles</text>
+
+  <!-- Arrow 2->3 -->
+  <path d="M480 222v16m0 0-4-4m4 4 4-4" stroke="#52525b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Layer 3 -->
+  <rect x="36" y="242" width="888" height="74" rx="10" fill="#161618" stroke="#2f6fed"/>
+  <text x="58" y="268" fill="#93c5fd" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="11" font-weight="600">LAYER 3 · TRUSTED EXECUTION ENGINE &amp; APPROVAL LEDGER (SQLite + Events)</text>
+  <rect x="58" y="278" width="260" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="188" y="295" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Fenced Worker Leases &amp; 2-Phase Staging Commit</text>
+  <rect x="334" y="278" width="280" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="474" y="295" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Strict Final Review + SHA-256 Binding</text>
+  <rect x="630" y="278" width="272" height="26" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="766" y="295" text-anchor="middle" fill="#f4f4f5" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Post-Approval Retro Archive (notes.md)</text>
+
+  <!-- Arrow 3->4 -->
+  <path d="M480 318v16m0 0-4-4m4 4 4-4" stroke="#52525b" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Layer 4 -->
+  <rect x="36" y="338" width="888" height="76" rx="10" fill="#161618" stroke="#2f2f35"/>
+  <text x="58" y="364" fill="#71717a" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="11" font-weight="600">LAYER 4 · macOS SEATBELT KERNEL BOUNDARY &amp; LOCAL DATA</text>
+  <rect x="58" y="374" width="270" height="28" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="193" y="392" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">sandbox-exec Confined Subprocesses</text>
+  <rect x="344" y="374" width="270" height="28" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="479" y="392" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">User-Owned CLIs (agy · codex · deepseek)</text>
+  <rect x="630" y="374" width="272" height="28" rx="5" fill="#101010" stroke="#3f3f46"/>
+  <text x="766" y="392" text-anchor="middle" fill="#e4e4e7" font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="12">Project KB (manual.md Readonly) + Local SQLite</text>
+</svg>

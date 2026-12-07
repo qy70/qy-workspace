@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private) / 安全漏洞私密上报
+    url: https://github.com/qy70/qy-workspace/security/advisories/new
+    about: Report vulnerabilities or data-boundary risks privately (do NOT file public issues)
+  - name: Community Q&A / 社区问答与交流
+    url: https://github.com/qy70/qy-workspace/discussions
+    about: Ask usage questions or share workflow setups with other users
