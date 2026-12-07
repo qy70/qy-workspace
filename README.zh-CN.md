@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases">
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/brand/download-macos-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/brand/download-macos-light.svg">
-      <img src="assets/brand/download-macos-dark.svg" alt="安装包维护中 — v2.1.0-beta.2 正在独立验收" width="360" height="62">
+      <img src="assets/brand/download-macos-dark.svg" alt="下载 macOS Apple Silicon 版本 — QY Workspace v2.1.0-beta.2 (25.2 MiB)" width="360" height="62">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases"><img src="https://img.shields.io/badge/安装包-维护中（beta.2%20待核准）-3f3f46?style=flat-square" alt="Installer Under Maintenance"></a>
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/最新版本-v2.1.0--beta.2%20(25.2%20MiB)-2f6fed?style=flat-square" alt="Release v2.1.0-beta.2"></a>
   <img src="https://img.shields.io/badge/物理实测-macOS%2026.6%20(arm64%2C%20构建最低%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/协议-免费公开测试版（专有软件）-27272a?style=flat-square" alt="Free Public Beta"></a>
   <a href="https://ssrqy.cn"><img src="https://img.shields.io/badge/官网-ssrqy.cn-2f6fed?style=flat-square" alt="ssrqy.cn"></a>
@@ -37,11 +37,11 @@
   <a href="#技术架构">技术架构</a> &nbsp;·&nbsp;
   <a href="#实证工程指标">工程实证</a> &nbsp;·&nbsp;
   <a href="#真实研发历程">研发历程</a> &nbsp;·&nbsp;
-  <a href="#安装与维护状态">安装状态</a> &nbsp;·&nbsp;
+  <a href="#安装与快速开始">安装下载</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">社区讨论</a>
 </p>
 
-> **维护与发行公告（`2026-12-07`）：** 为完善公测版认知资产隔离、默认工作流预置员工考评绑定与第三方许可证完整打包，`v2.1.0-beta.1` 安装包已暂时下架维护；候选版本 **`v2.1.0-beta.2`** 正处于独立全量验收阶段，通过门禁后再开放下载。本仓库不公开核心源码与内部商业知识库；安装前请阅读 [当前已知边界与兼容声明](docs/limitations.md)。
+> **公开发布说明（`v2.1.0-beta.2` · Apple Silicon 免费公测版）：** `v2.1.0-beta.2` 安装包已开放下载（内嵌 `CPython 3.11.18` 运行时与 Cython 核心模块；目标系统 `macOS 13.0+`，当前实机仅验证于 **`macOS 26.6 arm64`**；采用 Ad-hoc 签名，首次打开请使用**仍要打开**）。本仓库不公开核心源码与内部商业知识库；安装前请先阅读 [当前已知边界与兼容声明](docs/limitations.md)。
 
 ---
 
@@ -53,7 +53,7 @@
   </picture>
 </p>
 
-*（实机操作 GIF 动图与 P02 官方完整教程视频将在 `beta.2` 验收放行后制作上线。）*
+*（完整实机操作 GIF 动图与 P02 官方引导教程视频将在后续媒体更新中补充。）*
 
 ---
 
@@ -165,15 +165,20 @@
 | `2026-12-05` | 内部研发 (`V2.0`) | 编译落地 macOS 原生客户端 `WorkbenchApp`（Swift + WebKit）、持久化事件账本与交互式流程画布 |
 | `2026-12-06` | 内部研发 (`V2.1`) | 完成执行租约并发引擎（`R01–R06`）、三级真实考评体系（`F01–F08`）、`V1.2` 主 AI 认知盲评校准（`C0–C4`）及终版质检 |
 | `2026-12-07` *(日间内部)* | 内部研发 (`P01-R3`) | 完成 6 屏极简品牌引导、10 步离线交互演练与双向目录隔离（`HTTP 400`），冻结候选基线 `b811c9598aabf5b3` |
-| `2026-12-07T07:15Z` | **首次 GitHub 公开发行** | 上线公开仓库 `qy70/qy-workspace` 与首个 `v2.1.0-beta.1` 标签；随后按独立 R8 审查撤下旧包整改，推进 `v2.1.0-beta.2` 验收 |
+| `2026-12-07T07:15Z` | **首次 GitHub 公开发行 (`beta.1`)** | 上线公开仓库 `qy70/qy-workspace` 与首个 `v2.1.0-beta.1` 标签；随后按独立 R8 审查撤下旧包进行资产隔离与工程修复 |
+| `2026-12-07T09:20Z` | **正式上线 `v2.1.0-beta.2`** | 发布独立复验通过的 `v2.1.0-beta.2`（`26,388,060` B），落地双轨认知隔离、`general_delivery` 修复、3 员工真考与 `_exams/` 证据包、`qy-hub` 统一入口及完整第三方许可证 |
 
 ---
 
-<h2 id="安装与维护状态">安装与当前维护状态</h2>
+<h2 id="安装与快速开始">安装与快速开始</h2>
 
-1. **安装包临时维护中**：`v2.1.0-beta.1` 的 DMG 下载附件已暂时下架；候选版本 **`v2.1.0-beta.2`** 已完成认知资产双体系隔离、默认 `general_delivery` 绑定修复、预置 3 员工真考与便携 `_exams/` 证据构建、统一 CLI 回调入口与全套第三方许可证随包嵌入，当前正在等待独立门禁签字放行。
-2. 请关注 [GitHub Releases](https://github.com/qy70/qy-workspace/releases) 与 [Discussions](https://github.com/qy70/qy-workspace/discussions) 获取 `v2.1.0-beta.2` 正式开放下载公告与 `SHA256SUMS.txt`。
-3. 放行后请务必按 [安装与校验指南](docs/installation.md) 校验 `shasum -a 256` 并通过 **系统设置 → 隐私与安全性 → 仍要打开** 授权运行 Ad-hoc 签名版本。
+1. **下载安装包并校验 SHA-256（`v2.1.0-beta.2`）：** 前往 [GitHub Releases (`v2.1.0-beta.2`)](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2) 下载 `QY-Workspace-2.1.0-beta.2-arm64.dmg`（`25.2 MiB`）与 `SHA256SUMS.txt`：
+   ```bash
+   shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+   # 预期摘要：a4f1bfca907c7d283ea294a8809a49608ad9f94134f21482c2ed3aec00ea428d  QY-Workspace-2.1.0-beta.2-arm64.dmg
+   ```
+2. **拖入应用与首次打开授权：** 将 **QY Workspace.app** 拖入 `/Applications/`；由于公测版采用本地 Ad-hoc 签名，首次开启被拦截时请点 **完成**，再打开 **系统设置 → 隐私与安全性 → 仍要打开**（详见 [安装与校验指南](docs/installation.md)）。
+3. **先体验 0 调用离线示例：** 启动后浏览 6 屏架构引导并体验 **3 分钟离线交互示例**（不消耗模型额度、不写正式库），随后接入本机官方 `agy` / `codex` / `dsh` 创建首个隔离项目。
 
 完整文档：[安装与校验](docs/installation.md) · [快速入门](docs/quick-start.md) · [工具接入](docs/agent-setup.md) · [隐私边界](docs/privacy.md) · [已知局限](docs/limitations.md) · [排障指南](docs/troubleshooting.md)
 

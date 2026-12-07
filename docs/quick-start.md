@@ -1,6 +1,6 @@
 # Quick Start Guide / 快速上手指南
 
-> **Status (`2026-12-07`):** Installer assets are temporarily under maintenance pending `v2.1.0-beta.2` sign-off. The workflow steps below apply to the upcoming `v2.1.0-beta.2` public beta package.
+> **Release (`v2.1.0-beta.2`):** Follow the steps below with the `v2.1.0-beta.2` Apple Silicon package from [Releases](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2).
 
 1. **First Launch & Onboarding:**
    - Complete Gatekeeper **Open Anyway** once ([Installation](installation.md)).

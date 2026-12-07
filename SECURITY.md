@@ -4,8 +4,8 @@
 
 | Version | Status |
 | --- | --- |
-| `v2.1.0-beta.1` (macOS arm64) | Supported public beta / 当前支持公测版 |
-| Older internal test builds | Not supported for public distribution |
+| `v2.1.0-beta.2` (macOS arm64) | Supported public beta / 当前支持公测版 |
+| `v2.1.0-beta.1` and older builds | Superseded / Not supported |
 
 ## Reporting a Vulnerability / 漏洞报告方式
 
@@ -16,7 +16,7 @@ Use GitHub's built-in private channel:
 - If Private Vulnerability Reporting is temporarily unavailable in your region, open a minimal placeholder Issue titled `[Security Contact Request]` without any technical details or data, and maintainers will provide a private contact path.
 
 ### What to Include
-- Release tag (e.g., `v2.1.0-beta.1`) and macOS version (`arm64`)
+- Release tag (e.g., `v2.1.0-beta.2`) and macOS version (`arm64`)
 - Brief description of the affected boundary (Seatbelt isolation, project path validation, local HTTP CSRF token check, or binary packaging)
 - Minimal reproduction steps using sanitized dummy paths/data only
 

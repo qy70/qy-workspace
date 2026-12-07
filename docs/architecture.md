@@ -21,4 +21,4 @@
 4. **OS Kernel Sandbox & Local BYOT Adapters (`sandbox-exec`)**
    - Uses Apple's **OS kernel-enforced macOS Seatbelt (`sandbox-exec`)** profiles (`confined_command`) so background workers can write strictly inside authorized task staging/outbox paths and cannot read unrelated private folders or mutate `manual.md`.
 
-*Note: Architecture reflects the verified `v2.1.0-beta.1` design; it is not an external third-party security certification.*
+*Note: Architecture reflects the verified `v2.1.0-beta.2` design; it is not an external third-party security certification.*

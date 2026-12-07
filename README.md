@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases">
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/brand/download-macos-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/brand/download-macos-light.svg">
-      <img src="assets/brand/download-macos-dark.svg" alt="Installer Under Maintenance — v2.1.0-beta.2 In Independent Verification" width="360" height="62">
+      <img src="assets/brand/download-macos-dark.svg" alt="Download QY Workspace v2.1.0-beta.2 for macOS Apple Silicon (25.2 MiB)" width="360" height="62">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases"><img src="https://img.shields.io/badge/installer-maintenance%20(beta.2%20pending)-3f3f46?style=flat-square" alt="Installer Under Maintenance"></a>
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/release-v2.1.0--beta.2%20(25.2%20MiB)-2f6fed?style=flat-square" alt="Release v2.1.0-beta.2"></a>
   <img src="https://img.shields.io/badge/verified%20on-macOS%2026.6%20(arm64%2C%20min%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Free%20Public%20Beta%20(Proprietary)-27272a?style=flat-square" alt="License Free Public Beta"></a>
   <a href="https://ssrqy.cn"><img src="https://img.shields.io/badge/website-ssrqy.cn-2f6fed?style=flat-square" alt="Website ssrqy.cn"></a>
@@ -37,11 +37,11 @@
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#verified-engineering-benchmarks">Benchmarks</a> &nbsp;·&nbsp;
   <a href="#development-timeline">R&amp;D Timeline</a> &nbsp;·&nbsp;
-  <a href="#quick-start">Installation Status</a> &nbsp;·&nbsp;
+  <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">Discussions</a>
 </p>
 
-> **Maintenance & Distribution Notice (`2026-12-07`):** The `v2.1.0-beta.1` installer assets have been temporarily taken offline while we complete release-quality, starter-asset isolation, and third-party license packaging adjustments. Candidate **`v2.1.0-beta.2`** is currently undergoing independent verification prior to release gating. Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md).
+> **Public Beta Release (`v2.1.0-beta.2`, Apple Silicon):** Free downloadable public beta for Apple Silicon Macs (compiled for `macOS 13.0+`, physically verified on **`macOS 26.6 arm64`**; ad-hoc signed without Apple notarization — use **Open Anyway** on first launch). Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md) before installing.
 
 ---
 
@@ -53,7 +53,7 @@
   </picture>
 </p>
 
-*(Official guided demo GIFs and full end-to-end walkthrough video clips are scheduled for P02 after final `beta.2` release sign-off.)*
+*(Official guided demo GIFs and full end-to-end walkthrough video clips are scheduled for the P02 media update.)*
 
 ---
 
@@ -164,15 +164,20 @@ Internal R&amp;D dates below come directly from the engineering handoff ledger a
 | `2026-12-05` | Internal R&amp;D (`V2.0`) | Native macOS Swift+WebKit host (`WorkbenchApp`), persistent event ledger, interactive canvas |
 | `2026-12-06` | Internal R&amp;D (`V2.1`) | Leased execution engine (`R01–R06`), 3-tier exam gates (`F01–F08`), blinded `V1.2` cognitive calibration (`C0–C4`), release quality hardening |
 | `2026-12-07` *(AM)* | Internal R&amp;D (`P01-R3`) | 6-screen minimalist onboarding, 10-step offline interactive demo, bidirectional directory isolation (`HTTP 400`), frozen baseline `b811c9598aabf5b3` |
-| `2026-12-07T07:15Z` | **First Public GitHub Release** | Created `qy70/qy-workspace` and published initial `v2.1.0-beta.1` pre-release; followed by independent R8 audit takedown & `v2.1.0-beta.2` candidate verification |
+| `2026-12-07T07:15Z` | **First Public GitHub Release (`beta.1`)** | Created `qy70/qy-workspace` and published initial `v2.1.0-beta.1` pre-release; taken offline for R8/R9 starter-asset isolation & license audit |
+| `2026-12-07T09:20Z` | **Public Beta `v2.1.0-beta.2` Live** | Rebuilt standalone `.dmg` (`26,388,060` B) with dual cognitive isolation, `general_delivery.json` fix, real-examined starter `_exams/`, unified `qy-hub` CLI callback, and bundled licenses; passed 10/10 verification |
 
 ---
 
-<h2 id="quick-start">Installation Status (Under Maintenance)</h2>
+<h2 id="quick-start">Quick Start &amp; Verified Installation</h2>
 
-1. **Installer Temporarily Paused:** `v2.1.0-beta.1` DMG downloads have been taken down while **`v2.1.0-beta.2`** undergoes independent DMG verification (dual cognitive asset isolation, `general_delivery.json` workflow fix, certified starter `_exams/` bundle, unified `qy-hub` CLI entrypoint, and full third-party license packaging).
-2. Watch [GitHub Releases](https://github.com/qy70/qy-workspace/releases) or [Discussions](https://github.com/qy70/qy-workspace/discussions) for the signed `v2.1.0-beta.2` release announcement and `SHA256SUMS.txt`.
-3. Once released, installation remains strictly local on Apple Silicon macOS with **Gatekeeper Open Anyway** required for ad-hoc signed builds ([Installation Guide](docs/installation.md)).
+1. **Download &amp; Verify SHA-256 (`v2.1.0-beta.2`):** Download `QY-Workspace-2.1.0-beta.2-arm64.dmg` (`25.2 MiB`) and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2):
+   ```bash
+   shasum -a 256 -c SHA256SUMS.txt --ignore-missing
+   # Expected: a4f1bfca907c7d283ea294a8809a49608ad9f94134f21482c2ed3aec00ea428d  QY-Workspace-2.1.0-beta.2-arm64.dmg
+   ```
+2. **Install &amp; First Launch (Ad-Hoc Signed):** Drag **QY Workspace.app** into `/Applications/`. On first launch, allow it once via **System Settings → Privacy &amp; Security → Open Anyway** ([Installation Guide](docs/installation.md)).
+3. **Explore Safely First:** Complete the 6-screen onboarding and the **3-minute offline interactive demo** (zero LLM calls, zero DB writes), then connect your local `agy` / `codex` / `dsh` CLI to run an isolated project.
 
 See full guides: [Installation](docs/installation.md) · [Quick Start](docs/quick-start.md) · [Agent Setup](docs/agent-setup.md) · [Privacy](docs/privacy.md) · [Limitations](docs/limitations.md) · [Troubleshooting](docs/troubleshooting.md)
 

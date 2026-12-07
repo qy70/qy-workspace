@@ -8,7 +8,7 @@
   </picture>
 </p>
 
-## 1. Public Beta vs. Private Full Edition (Re-Evaluated for `v2.1.0-beta.2`)
+## 1. Public Beta vs. Private Full Edition (Verified for `v2.1.0-beta.2`)
 
 | Group | Paired Tasks | Mean Total (/12) | Critical Fails | `intent` | `judgment` | `evidence` | `usefulness` | `efficiency` | `control` | Notes |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | --- |

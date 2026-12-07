@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="62" viewBox="0 0 360 62" role="img" aria-label="Installer Under Maintenance — v2.1.0-beta.2 Candidate In Verification">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="62" viewBox="0 0 360 62" role="img" aria-label="Download for macOS — Apple Silicon v2.1.0-beta.2 (25.2 MiB)">
   <rect x="1" y="1" width="358" height="60" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1.5"/>
   <rect x="14" y="13" width="36" height="36" rx="8" fill="#101010"/>
-  <path d="M32 23v8m0 4.2v.8" fill="none" stroke="#FAFAFA" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="32" cy="31" r="10.5" fill="none" stroke="#FAFAFA" stroke-width="1.6"/>
-  <text x="64" y="28" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="700" fill="#101010">Installer Under Maintenance</text>
-  <text x="64" y="46" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.2" font-weight="500" fill="#52525B">v2.1.0-beta.2 · Independent Review Gating</text>
+  <path d="M32 22v12m0 0l-4.5-4.5M32 34l4.5-4.5M24 39h16" fill="none" stroke="#FAFAFA" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="64" y="28" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#101010">Download for macOS</text>
+  <text x="64" y="46" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="500" fill="#52525B">Apple Silicon · v2.1.0-beta.2 (25.2 MiB)</text>
 </svg>

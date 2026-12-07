@@ -1,7 +1,7 @@
 # Troubleshooting / 常见问题排查
 
 ## 1. "QY Workspace cannot be opened because the developer cannot be verified"
-This is expected on first launch because `v2.1.0-beta.1` is ad-hoc signed without paid Apple notarization:
+This is expected on first launch because `v2.1.0-beta.2` is ad-hoc signed without paid Apple notarization:
 - Click **Done** on the warning dialog.
 - Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to **QY Workspace**.
 - Do **not** disable SIP or Gatekeeper globally (`sudo spctl --master-disable` is unsafe and unnecessary).

@@ -8,6 +8,6 @@ This repository publishes official **QY Workspace** Public Beta installers, docu
 3. **Documentation Fixes**: Pull requests improving clarity in `README.md`, `README.zh-CN.md`, or `docs/*.md` are welcome!
 
 ## Ground Rules
-- Only report issues against verified release versions (`v2.1.0-beta.1` etc.).
+- Only report issues against verified release versions (`v2.1.0-beta.2` etc.).
 - Do not upload third-party copyrighted materials or proprietary datasets without clear permission.
 - Security findings belong strictly in [SECURITY.md](SECURITY.md), not public Issues.
