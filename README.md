@@ -14,6 +14,14 @@
   English &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
 </p>
 
+## See a human override a decision
+
+[**Watch the 93-second recording**](https://ssrqy.cn/en/projects/agents/#agents-walkthrough)
+
+A fictional maintenance ticket starts with a prepared draft. A reviewer overrides the decision in an isolated English workspace. The same request is then replayed once to check for duplicate actions. The recording shows local approval and a sequential retry. Concurrent requests and external dispatch are outside its scope.
+
+On an Apple Silicon Mac, download the DMG from the release below, verify its checksum and follow the [installation guide](docs/installation.md). Choose **Try Offline Walkthrough (Zero Model Calls)** on the welcome screen to practice returning a draft, comparing changes and approving a revision. This repository contains public beta documentation. The core is proprietary.
+
 <p align="center">
   <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
     <picture>
@@ -37,12 +45,12 @@
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#verified-engineering-benchmarks">Benchmarks</a> &nbsp;·&nbsp;
   <a href="#development-timeline">R&amp;D Timeline</a> &nbsp;·&nbsp;
-  <a href="https://ssrqy.cn/en/projects/agents/#agents-walkthrough">30-second walkthrough (no install)</a> &nbsp;·&nbsp;
+  <a href="https://ssrqy.cn/en/projects/agents/#agents-walkthrough">93-second approval recording</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">Discussions</a>
 </p>
 
-> **Public Beta Release (`v2.1.0-beta.2`, Apple Silicon):** Free downloadable public beta for Apple Silicon Macs (compiled for `macOS 13.0+`, physically verified on **`macOS 26.6 arm64`**; ad-hoc signed without Apple notarization — use **Open Anyway** on first launch). Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md) before installing.
+> **Public Beta Release (`v2.1.0-beta.2`, Apple Silicon):** Free downloadable public beta for Apple Silicon Macs (compiled for `macOS 13.0+`, physically verified on **`macOS 26.6 arm64`**; ad-hoc signed without Apple notarization). Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md) before installing.
 
 ---
 
@@ -53,8 +61,6 @@
     <img src="assets/screenshots/workspace-dark.png" alt="QY Workspace Console Interface — Read-Only Cognitive Center and Project Scoped Context" width="100%">
   </picture>
 </p>
-
-*(Official guided demo GIFs and full end-to-end walkthrough video clips are scheduled for the P02 media update.)*
 
 ---
 
