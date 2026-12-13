@@ -5,22 +5,15 @@
 <h1 align="center">QY WORKSPACE（协同工作台）</h1>
 
 <p align="center">
-  <strong>打造属于你自己的专业 AI 团队。</strong><br>
-  一个协同工作台，统筹多款本机 AI 工具、专业数字员工与持续积累的项目知识。<br>
-  <em>从使用 AI，到组织 AI —— 面向 macOS Apple Silicon 的本地优先协同工作台。</em>
+  <strong>在 Mac 上为一人公司组建 AI 团队</strong><br>
+  每个岗位都能单独换模型，职责、技能和验收标准照旧。
 </p>
 
 <p align="center">
   <a href="README.md">English</a> &nbsp;·&nbsp; 简体中文
 </p>
 
-## 先看一次人工改判
-
-[**观看 93 秒录屏，无需安装**](https://ssrqy.cn/projects/agents/#agents-walkthrough)
-
-演示用一张虚构维修工单和预设草稿。在隔离的英文工作区里，审核人实际改判，随后顺序重放一次相同请求，检查动作有没有重复执行。录屏展示本地审批和重试，未覆盖并发请求或外部派单。
-
-有 Apple Silicon Mac 的读者可从下方发行页下载 DMG，核对校验值后按[安装说明](docs/installation.md)操作。在欢迎页选 **Try Offline Walkthrough (Zero Model Calls)**，用内置样例练习退回、比较修改和批准。仓库提供公开测试版文档与示例说明，核心代码为专有软件。
+比如你要写一篇产品介绍。你定目标，协调员拆分任务，调研员核对资料。哪一步需要修改，你就退回哪一步。验收后，归库专员整理成果，方便下次复用。
 
 <p align="center">
   <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
@@ -30,6 +23,11 @@
       <img src="assets/brand/download-macos-dark.svg" alt="下载 macOS Apple Silicon 版本 — QY Workspace v2.1.0-beta.2 (25.2 MiB)" width="360" height="62">
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://ssrqy.cn/projects/agents/"><strong>项目页与实机截图</strong></a> &nbsp;·&nbsp;
+  <a href="#安装与快速开始">校验与安装</a>
 </p>
 
 <p align="center">
@@ -45,12 +43,14 @@
   <a href="#技术架构">技术架构</a> &nbsp;·&nbsp;
   <a href="#实证工程指标">工程实证</a> &nbsp;·&nbsp;
   <a href="#真实研发历程">研发历程</a> &nbsp;·&nbsp;
-  <a href="https://ssrqy.cn/projects/agents/#agents-walkthrough">93 秒审批录屏</a> &nbsp;·&nbsp;
+  <a href="#demos">交接与审批演示</a> &nbsp;·&nbsp;
   <a href="#安装与快速开始">安装下载</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">社区讨论</a>
 </p>
 
 > **公开发布说明（`v2.1.0-beta.2` · Apple Silicon 免费公测版）：** `v2.1.0-beta.2` 安装包已开放下载（内嵌 `CPython 3.11.18` 运行时与 Cython 核心模块；目标系统 `macOS 13.0+`，当前实机仅验证于 **`macOS 26.6 arm64`**；采用 Ad-hoc 签名，未经 Apple 公证）。本仓库不公开核心源码与内部商业知识库；安装前请先阅读 [当前已知边界与兼容声明](docs/limitations.md)。
+
+在[发行页](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2)下载 DMG 和校验文件，按[安装说明](docs/installation.md)核对 SHA-256。首次打开时，选择 **Try Offline Walkthrough (Zero Model Calls)**，用内置样例练习退回草稿、比较修改和批准交付。
 
 ---
 
@@ -61,6 +61,18 @@
     <img src="assets/screenshots/workspace-dark.png" alt="QY Workspace 主 AI 认知中枢与项目工作台" width="100%">
   </picture>
 </p>
+
+---
+
+<h2 id="demos">任务如何交接，结果如何验收</h2>
+
+[**技术拆解 · 2:03 · 普通话**](https://ssrqy.cn/projects/agents/demo/#tech)　看调研原稿如何进入下一步的规划简报。
+
+这段演示使用本机开发版 v2.2，界面和样例与公开测试版 v2.1.0-beta.2 有差异。演示在隔离环境中重放与主 AI 的脚本对话，前六步由人工交回文件，未在线调用外部模型。任务停在终审，未对外发布。
+
+[**观看 93 秒录屏，无需安装**](https://ssrqy.cn/projects/agents/#agents-walkthrough)
+
+演示用一张虚构维修工单和预设草稿。在隔离的英文工作区里，审核人实际改判，随后顺序重放一次相同请求，检查动作有没有重复执行。录屏展示本地审批和重试，未覆盖并发请求或外部派单。
 
 ---
 

@@ -5,22 +5,15 @@
 <h1 align="center">QY WORKSPACE</h1>
 
 <p align="center">
-  <strong>Build your own AI organization.</strong><br>
-  One workspace. Multiple AI tools. Specialized employees. Persistent knowledge.<br>
-  <em>From using AI to organizing AI — for macOS Apple Silicon.</em>
+  <strong>An AI team for your one-person business</strong><br>
+  Run the team on your Mac. Change the model for any role without rewriting its duties, skills or acceptance criteria.
 </p>
 
 <p align="center">
   English &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
 </p>
 
-## See a human override a decision
-
-[**Watch the 93-second recording**](https://ssrqy.cn/en/projects/agents/#agents-walkthrough)
-
-A fictional maintenance ticket starts with a prepared draft. A reviewer overrides the decision in an isolated English workspace. The same request is then replayed once to check for duplicate actions. The recording shows local approval and a sequential retry. Concurrent requests and external dispatch are outside its scope.
-
-On an Apple Silicon Mac, download the DMG from the release below, verify its checksum and follow the [installation guide](docs/installation.md). Choose **Try Offline Walkthrough (Zero Model Calls)** on the welcome screen to practice returning a draft, comparing changes and approving a revision. This repository contains public beta documentation. The core is proprietary.
+Say you need a post introducing your product. You set the goal, a coordinator breaks down the work, and a researcher checks the sources. You can send just one step back for revision. Once you approve the work, an archivist saves it for reuse.
 
 <p align="center">
   <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
@@ -30,6 +23,11 @@ On an Apple Silicon Mac, download the DMG from the release below, verify its che
       <img src="assets/brand/download-macos-dark.svg" alt="Download QY Workspace v2.1.0-beta.2 for macOS Apple Silicon (25.2 MiB)" width="360" height="62">
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://ssrqy.cn/en/projects/agents/"><strong>Project page and screenshots</strong></a> &nbsp;·&nbsp;
+  <a href="#quick-start">Verify and install</a>
 </p>
 
 <p align="center">
@@ -45,12 +43,14 @@ On an Apple Silicon Mac, download the DMG from the release below, verify its che
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#verified-engineering-benchmarks">Benchmarks</a> &nbsp;·&nbsp;
   <a href="#development-timeline">R&amp;D Timeline</a> &nbsp;·&nbsp;
-  <a href="https://ssrqy.cn/en/projects/agents/#agents-walkthrough">93-second approval recording</a> &nbsp;·&nbsp;
+  <a href="#demos">Handoff and review demos</a> &nbsp;·&nbsp;
   <a href="#quick-start">Quick Start</a> &nbsp;·&nbsp;
   <a href="https://github.com/qy70/qy-workspace/discussions">Discussions</a>
 </p>
 
 > **Public Beta Release (`v2.1.0-beta.2`, Apple Silicon):** Free downloadable public beta for Apple Silicon Macs (compiled for `macOS 13.0+`, physically verified on **`macOS 26.6 arm64`**; ad-hoc signed without Apple notarization). Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md) before installing.
+
+Download the DMG and checksum file from the [release page](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2) and follow the [installation guide](docs/installation.md) to verify SHA-256. On the welcome screen, choose **Try Offline Walkthrough (Zero Model Calls)** to practice returning a draft, comparing changes and approving a revision.
 
 ---
 
@@ -61,6 +61,18 @@ On an Apple Silicon Mac, download the DMG from the release below, verify its che
     <img src="assets/screenshots/workspace-dark.png" alt="QY Workspace Console Interface — Read-Only Cognitive Center and Project Scoped Context" width="100%">
   </picture>
 </p>
+
+---
+
+<h2 id="demos">Handoffs and human review</h2>
+
+[**Technical walkthrough · 2:03 · Mandarin**](https://ssrqy.cn/projects/agents/demo/#tech) — See how the researcher's original report becomes part of the next role's planning brief.
+
+The local v2.2 development build differs from the public beta (v2.1.0-beta.2). This isolated demo replays a scripted chat with the lead AI. An operator manually returns files for the first six steps. The post stays in final review, with no live model calls or automatic publishing.
+
+[**Watch the 93-second recording**](https://ssrqy.cn/en/projects/agents/#agents-walkthrough)
+
+A fictional maintenance ticket starts with a prepared draft. A reviewer overrides the decision in an isolated English workspace. The same request is then replayed once to check for duplicate actions. The recording shows local approval and a sequential retry. Concurrent requests and external dispatch are outside its scope.
 
 ---
 
