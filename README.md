@@ -16,11 +16,11 @@
 Say you need a post introducing your product. You set the goal, a coordinator breaks down the work, and a researcher checks the sources. You can send just one step back for revision. Once you approve the work, an archivist saves it for reuse.
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/brand/download-macos-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/brand/download-macos-light.svg">
-      <img src="assets/brand/download-macos-dark.svg" alt="Download QY Workspace v2.1.0-beta.2 for macOS Apple Silicon (25.2 MiB)" width="360" height="62">
+      <img src="assets/brand/download-macos-dark.svg" alt="Download QY Workspace v2.2.0-beta.1 for macOS Apple Silicon" width="360" height="62">
     </picture>
   </a>
 </p>
@@ -31,7 +31,7 @@ Say you need a post introducing your product. You set the goal, a coordinator br
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/release-v2.1.0--beta.2%20(25.2%20MiB)-2f6fed?style=flat-square" alt="Release v2.1.0-beta.2"></a>
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1"><img src="https://img.shields.io/badge/release-v2.2.0--beta.1-2f6fed?style=flat-square" alt="Release v2.2.0-beta.1"></a>
   <img src="https://img.shields.io/badge/verified%20on-macOS%2026.6%20(arm64%2C%20min%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-Free%20Public%20Beta%20(Proprietary)-27272a?style=flat-square" alt="License Free Public Beta"></a>
   <a href="https://ssrqy.cn/en/projects/agents/"><img src="https://img.shields.io/badge/website-ssrqy.cn-2f6fed?style=flat-square" alt="Website ssrqy.cn"></a>
@@ -48,11 +48,22 @@ Say you need a post introducing your product. You set the goal, a coordinator br
   <a href="https://github.com/qy70/qy-workspace/discussions">Discussions</a>
 </p>
 
-> **Public Beta Release (`v2.1.0-beta.2`, Apple Silicon):** Free downloadable public beta for Apple Silicon Macs (compiled for `macOS 13.0+`, physically verified on **`macOS 26.6 arm64`**; ad-hoc signed without Apple notarization). Core source code and private R&amp;D assets are withheld. Review [Current Limitations & Verification Scope](docs/limitations.md) before installing.
+**[Download v2.2.0-beta.1](https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1)** · Free public beta for Apple Silicon Macs. The build targets macOS 13 or later. Testing on physical hardware covers macOS 26.6 (arm64) only. The app is ad-hoc signed and has no Apple notarization. The package contains public starter templates. Core source and private workspaces remain private.
 
-Download the DMG and checksum file from the [release page](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2) and follow the [installation guide](docs/installation.md) to verify SHA-256. On the welcome screen, choose **Try Offline Walkthrough (Zero Model Calls)** to practice returning a draft, comparing changes and approving a revision.
+Upgrading? [Back up the previous app, data directory and project files](docs/installation.md#upgrade) first. On first launch, choose **体验离线示例** (Try the offline example) to practice returning a draft, comparing changes and approving a revision without a model account.
+
+### What’s new in v2.2
+
+- **Pending work** brings reviews, permission requests and manual handoffs together. Select an item to open the relevant task.
+- **Delivery Center** checks the approval record and file hashes. If one file changes, even under the same name, the entire delivery goes back for review. Sharing still needs separate authorization.
+- **Main chat** shows how many preferences fit in the current prompt and which model the tool reported. Refresh the Codex model list after switching accounts.
+- **Keyboard controls** let you send with Enter and insert a line with Shift + Enter on Home and in main chat. Use ⌘K to search and Esc to go back.
+
+[Changelog](CHANGELOG.md) · [Compatibility](docs/limitations.md) · [Data and privacy](docs/privacy.md)
 
 ---
+
+*The screenshots below show v2.1.0-beta.2. The current layout may differ.*
 
 <p align="center">
   <picture>
@@ -68,7 +79,7 @@ Download the DMG and checksum file from the [release page](https://github.com/qy
 
 [**Technical walkthrough · 2:03 · Mandarin**](https://ssrqy.cn/projects/agents/demo/#tech) — See how the researcher's original report becomes part of the next role's planning brief.
 
-The local v2.2 development build differs from the public beta (v2.1.0-beta.2). This isolated demo replays a scripted chat with the lead AI. An operator manually returns files for the first six steps. The post stays in final review, with no live model calls or automatic publishing.
+The recording uses a v2.2 development build. The sample projects and interface may differ from the downloadable app. This isolated demo replays a scripted chat with the lead AI. An operator manually returns files for the first six steps. The post stays in final review, with no live model calls or automatic publishing.
 
 [**Watch the 93-second recording**](https://ssrqy.cn/en/projects/agents/#agents-walkthrough)
 
@@ -158,7 +169,7 @@ Most power users already subscribe to multiple AI tools, yet still work in scatt
   </picture>
 </p>
 
-To avoid misleading users, **Public Beta Edition** measurements (using trimmed, public-risk-acceptable capability guides) are reported separately from **Private Full Edition** historical benchmarks:
+The figures below cover the [v2.1.0-beta.2 comparison](docs/evaluation.md) and earlier internal tests. A new score for v2.2.0-beta.1 is unavailable.
 
 | Suite & Edition | Scope & Conditions | Key Observed Results |
 | --- | --- | --- |
@@ -185,18 +196,19 @@ Internal R&amp;D dates below come directly from the engineering handoff ledger a
 | `2026-12-07` *(AM)* | Internal R&amp;D (`P01-R3`) | 6-screen minimalist onboarding, 10-step offline interactive demo, bidirectional directory isolation (`HTTP 400`), frozen baseline `b811c9598aabf5b3` |
 | `2026-12-07T07:15Z` | **First Public GitHub Release (`beta.1`)** | Created `qy70/qy-workspace` and published initial `v2.1.0-beta.1` pre-release; taken offline for R8/R9 starter-asset isolation & license audit |
 | `2026-12-07T09:20Z` | **Public Beta `v2.1.0-beta.2` Live** | Rebuilt standalone `.dmg` (`26,388,060` B) with dual cognitive isolation, `general_delivery.json` fix, real-examined starter `_exams/`, unified `qy-hub` CLI callback, and bundled licenses; passed 10/10 verification |
+| `2026-12-17` | **Public beta `v2.2.0-beta.1`** | Pending work, delivery checks, new project routing, Codex model refresh, preference counts and keyboard controls |
 
 ---
 
 <h2 id="quick-start">Quick Start &amp; Verified Installation</h2>
 
-1. **Download &amp; Verify SHA-256 (`v2.1.0-beta.2`):** Download `QY-Workspace-2.1.0-beta.2-arm64.dmg` (`25.2 MiB`) and `SHA256SUMS.txt` from [GitHub Releases](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2):
+1. Get `QY-Workspace-2.2.0-beta.1-arm64.dmg` and `SHA256SUMS.txt` from the [same release](https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1). In their folder, run the command below. Check for the exact filename and `OK`.
    ```bash
-   shasum -a 256 -c SHA256SUMS.txt --ignore-missing
-   # Expected: a4f1bfca907c7d283ea294a8809a49608ad9f94134f21482c2ed3aec00ea428d  QY-Workspace-2.1.0-beta.2-arm64.dmg
+   shasum -a 256 -c SHA256SUMS.txt
    ```
-2. **Install &amp; First Launch (Ad-Hoc Signed):** Drag **QY Workspace.app** into `/Applications/`. On first launch, allow it once via **System Settings → Privacy &amp; Security → Open Anyway** ([Installation Guide](docs/installation.md)).
-3. **Explore Safely First:** Complete the 6-screen onboarding and the **3-minute offline interactive demo** (zero LLM calls, zero DB writes), then connect your local `agy` / `codex` / `dsh` CLI to run an isolated project.
+2. **Upgrading?** [Stop the services and back up](docs/installation.md#upgrade) the previous app, the entire `~/Library/Application Support/QY Workspace/` directory and any external project folders.
+3. Open the DMG and drag **QY Workspace.app** into Applications. If macOS cannot verify the developer, check the source and checksum before using **System Settings → Privacy & Security → Open Anyway**.
+4. Try the offline example. For real work, connect a signed-in local tool and choose a dedicated project folder.
 
 See full guides: [Installation](docs/installation.md) · [Quick Start](docs/quick-start.md) · [Agent Setup](docs/agent-setup.md) · [Privacy](docs/privacy.md) · [Limitations](docs/limitations.md) · [Troubleshooting](docs/troubleshooting.md)
 

@@ -16,11 +16,11 @@
 比如你要写一篇产品介绍。你定目标，协调员拆分任务，调研员核对资料。哪一步需要修改，你就退回哪一步。验收后，归库专员整理成果，方便下次复用。
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2">
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/brand/download-macos-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/brand/download-macos-light.svg">
-      <img src="assets/brand/download-macos-dark.svg" alt="下载 macOS Apple Silicon 版本 — QY Workspace v2.1.0-beta.2 (25.2 MiB)" width="360" height="62">
+      <img src="assets/brand/download-macos-dark.svg" alt="下载 macOS Apple Silicon 版本 — QY Workspace v2.2.0-beta.1" width="360" height="62">
     </picture>
   </a>
 </p>
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2"><img src="https://img.shields.io/badge/最新版本-v2.1.0--beta.2%20(25.2%20MiB)-2f6fed?style=flat-square" alt="Release v2.1.0-beta.2"></a>
+  <a href="https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1"><img src="https://img.shields.io/badge/最新版本-v2.2.0--beta.1-2f6fed?style=flat-square" alt="Release v2.2.0-beta.1"></a>
   <img src="https://img.shields.io/badge/物理实测-macOS%2026.6%20(arm64%2C%20构建最低%2013.0)-27272a?style=flat-square" alt="Verified on macOS 26.6 arm64">
   <a href="LICENSE.md"><img src="https://img.shields.io/badge/协议-免费公开测试版（专有软件）-27272a?style=flat-square" alt="Free Public Beta"></a>
   <a href="https://ssrqy.cn/projects/agents/"><img src="https://img.shields.io/badge/官网-ssrqy.cn-2f6fed?style=flat-square" alt="ssrqy.cn"></a>
@@ -48,11 +48,22 @@
   <a href="https://github.com/qy70/qy-workspace/discussions">社区讨论</a>
 </p>
 
-> **公开发布说明（`v2.1.0-beta.2` · Apple Silicon 免费公测版）：** `v2.1.0-beta.2` 安装包已开放下载（内嵌 `CPython 3.11.18` 运行时与 Cython 核心模块；目标系统 `macOS 13.0+`，当前实机仅验证于 **`macOS 26.6 arm64`**；采用 Ad-hoc 签名，未经 Apple 公证）。本仓库不公开核心源码与内部商业知识库；安装前请先阅读 [当前已知边界与兼容声明](docs/limitations.md)。
+**[下载 v2.2.0-beta.1](https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1)** · 免费公测，面向 Apple Silicon Mac。最低构建目标为 macOS 13，实机验证范围为 macOS 26.6（arm64）。应用采用本地临时签名，未经 Apple 公证。公测版使用公开模板，核心源码和私人工作区不随包分发。
 
-在[发行页](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2)下载 DMG 和校验文件，按[安装说明](docs/installation.md)核对 SHA-256。首次打开时，选择 **Try Offline Walkthrough (Zero Model Calls)**，用内置样例练习退回草稿、比较修改和批准交付。
+升级前请按[安装说明](docs/installation.md#upgrade)备份旧版应用、完整数据目录和项目文件。首次使用可以在欢迎页点 **体验离线示例**，练习退回、比对和验收，无需模型账号。
+
+### v2.2 有什么变化
+
+- **待我处理** 集中显示待审稿、外部授权、手工交接等事项。点开一项就能回到对应任务。
+- **交付中心** 核对终审记录和文件摘要。即使文件名没变，改过其中一份也会让整批交付转入复核。对外发送仍需另行授权。
+- **主对话** 显示本轮带入了多少条偏好，也能查看模型回执。连接 Codex 后可以手动刷新当前账号可见的模型。
+- **键盘操作** 在首页和主对话按 Enter 发送、Shift + Enter 换行。按 ⌘K 搜索，按 Esc 返回。
+
+[完整更新记录](CHANGELOG.md) · [兼容范围](docs/limitations.md) · [数据与隐私](docs/privacy.md)
 
 ---
+
+*下方界面截图来自 v2.1.0-beta.2，仅供参考。*
 
 <p align="center">
   <picture>
@@ -68,7 +79,7 @@
 
 [**技术拆解 · 2:03 · 普通话**](https://ssrqy.cn/projects/agents/demo/#tech)　看调研原稿如何进入下一步的规划简报。
 
-这段演示使用本机开发版 v2.2，界面和样例与公开测试版 v2.1.0-beta.2 有差异。演示在隔离环境中重放与主 AI 的脚本对话，前六步由人工交回文件，未在线调用外部模型。任务停在终审，未对外发布。
+这段演示录制于 v2.2 开发版，界面和示例项目与下载版可能有差异。演示在隔离环境中重放与主 AI 的脚本对话，前六步由人工交回文件，未在线调用外部模型。任务停在终审，未对外发布。
 
 [**观看 93 秒录屏，无需安装**](https://ssrqy.cn/projects/agents/#agents-walkthrough)
 
@@ -159,7 +170,7 @@
   </picture>
 </p>
 
-为坚持口径诚实，以下**严格区分“公测版脱敏认知包”实测对比结果与“私人完整版”历史工程基线**，绝不将内部完整版高分直接宣传为公测版成绩：
+以下数据来自 [v2.1.0-beta.2 公测版对照评测](docs/evaluation.md)和内部历史测试。v2.2.0-beta.1 尚无同口径的新评分。
 
 | 评测项目与适用版本 | 实验范围与条件 | 实测结果与严谨口径说明 |
 | --- | --- | --- |
@@ -169,7 +180,7 @@
 | **F06 内核沙箱与强杀恢复** | Apple Silicon Mac 验证 `sandbox-exec`、daemon `SIGKILL` 恢复与异地还原 | 未授权跨目录读写返回内核 `Operation not permitted`；2 轮强杀恢复与还原一致通过 |
 | **F07 两轮知识复用闭环** *(私人完整版基线)* | 2 个隔离多阶段项目，脚本模拟人工审核节奏 | **项目 A**：`68 → 92 → 第2轮一次 90`（0 返工，耗时 `-38.5%`，输入 `-55%`）<br>**项目 B**：`76 → 单测全通 → 第2轮一次 95`（0 返工，`16/16 unittest`） |
 
-> **三项诚实边界披露：** **1)** **5 名外部陌生用户盲测（`A17`）仍为 `NOT_RUN`**。 **2)** **系统兼容声明**：二进制构建最低目标为 `macOS 13.0`（`WorkbenchApp` `minos 13.0` / Python 运行时及 `.so` `minos 11.0`，仅 `arm64`），截至目前**仅在本机 `macOS 26.6`（`arm64`）完成物理实机验证**；`macOS 13.0–15.x` 与外部陌生电脑尚未实机覆盖。 **3)** **本地资产边界**：安装包随附的 `seed/` 为公测风险可接受版本，工作台**绝不宣称本地文件绝对不可提取**。
+> **三项诚实边界披露：** **1)** **5 名外部陌生用户盲测（`A17`）仍为 `NOT_RUN`**。 **2)** **系统兼容声明**：二进制构建最低目标为 `macOS 13.0`（`WorkbenchApp` `minos 13.0` / 内置 Python 运行时 `minos 11.0`，仅 `arm64`），截至目前**仅在本机 `macOS 26.6`（`arm64`）完成物理实机验证**；`macOS 13.0–15.x` 与外部陌生电脑尚未实机覆盖。 **3)** **本地资产边界**：安装包随附的 `seed/` 为公测风险可接受版本，工作台**绝不宣称本地文件绝对不可提取**。
 
 ---
 
@@ -186,18 +197,19 @@
 | `2026-12-07` *(日间内部)* | 内部研发 (`P01-R3`) | 完成 6 屏极简品牌引导、10 步离线交互演练与双向目录隔离（`HTTP 400`），冻结候选基线 `b811c9598aabf5b3` |
 | `2026-12-07T07:15Z` | **首次 GitHub 公开发行 (`beta.1`)** | 上线公开仓库 `qy70/qy-workspace` 与首个 `v2.1.0-beta.1` 标签；随后按独立 R8 审查撤下旧包进行资产隔离与工程修复 |
 | `2026-12-07T09:20Z` | **正式上线 `v2.1.0-beta.2`** | 发布独立复验通过的 `v2.1.0-beta.2`（`26,388,060` B），落地双轨认知隔离、`general_delivery` 修复、3 员工真考与 `_exams/` 证据包、`qy-hub` 统一入口及完整第三方许可证 |
+| `2026-12-17` | **公测版 `v2.2.0-beta.1`** | 增加统一待办和交付复核，改进新项目流程选择、模型列表刷新、偏好显示和键盘操作 |
 
 ---
 
 <h2 id="安装与快速开始">安装与快速开始</h2>
 
-1. **下载安装包并校验 SHA-256（`v2.1.0-beta.2`）：** 前往 [GitHub Releases (`v2.1.0-beta.2`)](https://github.com/qy70/qy-workspace/releases/tag/v2.1.0-beta.2) 下载 `QY-Workspace-2.1.0-beta.2-arm64.dmg`（`25.2 MiB`）与 `SHA256SUMS.txt`：
+1. 在[本版发行页](https://github.com/qy70/qy-workspace/releases/tag/v2.2.0-beta.1)下载 `QY-Workspace-2.2.0-beta.1-arm64.dmg` 和 `SHA256SUMS.txt`。在两个文件所在的同一目录运行校验，确认显示本版文件名和 `OK`。
    ```bash
-   shasum -a 256 -c SHA256SUMS.txt --ignore-missing
-   # 预期摘要：a4f1bfca907c7d283ea294a8809a49608ad9f94134f21482c2ed3aec00ea428d  QY-Workspace-2.1.0-beta.2-arm64.dmg
+   shasum -a 256 -c SHA256SUMS.txt
    ```
-2. **拖入应用与首次打开授权：** 将 **QY Workspace.app** 拖入 `/Applications/`；由于公测版采用本地 Ad-hoc 签名，首次开启被拦截时请点 **完成**，再打开 **系统设置 → 隐私与安全性 → 仍要打开**（详见 [安装与校验指南](docs/installation.md)）。
-3. **先体验 0 调用离线示例：** 启动后浏览 6 屏架构引导并体验 **3 分钟离线交互示例**（不消耗模型额度、不写正式库），随后接入本机官方 `agy` / `codex` / `dsh` 创建首个隔离项目。
+2. **从旧版升级时先备份。** 按[安装与回退指南](docs/installation.md#upgrade)停服，另存旧应用、完整的 `~/Library/Application Support/QY Workspace/` 和外部项目目录。
+3. 打开 DMG，将 **QY Workspace.app** 拖入「应用程序」。若 macOS 提示无法验证开发者，请确认下载来源和校验结果，再到「系统设置 → 隐私与安全性」选择「仍要打开」。
+4. 先在欢迎页点 **体验离线示例**。要运行自己的任务，再接入已登录的本机工具，选择独立的项目文件夹。
 
 完整文档：[安装与校验](docs/installation.md) · [快速入门](docs/quick-start.md) · [工具接入](docs/agent-setup.md) · [隐私边界](docs/privacy.md) · [已知局限](docs/limitations.md) · [排障指南](docs/troubleshooting.md)
 

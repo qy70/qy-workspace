@@ -21,4 +21,10 @@
 4. **OS Kernel Sandbox & Local BYOT Adapters (`sandbox-exec`)**
    - Uses Apple's **OS kernel-enforced macOS Seatbelt (`sandbox-exec`)** profiles (`confined_command`) so background workers can write strictly inside authorized task staging/outbox paths and cannot read unrelated private folders or mutate `manual.md`.
 
-*Note: Architecture reflects the verified `v2.1.0-beta.2` design; it is not an external third-party security certification.*
+## Changes in v2.2
+
+Home and project pages share pending items. Delivery Center checks each batch against the accepted revision, review receipt and file digests. A mismatch puts the batch on hold. External sharing has a separate authorization step.
+
+The system audit checks the database without resuming paused work. Restore verification checks file integrity and reports a separate startup result in an isolated directory.
+
+The diagram illustrates the v2.1.0-beta.2 architecture. It carries no external security certification.

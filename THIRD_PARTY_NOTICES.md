@@ -1,8 +1,8 @@
 # Third-Party Open-Source Notices / 第三方开源组件声明
 
-**QY Workspace (`v2.1.0-beta.2`)** application logic uses **zero third-party PyPI runtime dependencies** and **zero external web CDNs**.
+**QY Workspace (`v2.2.0-beta.1`)** application logic uses **zero third-party PyPI runtime dependencies** and **zero external web CDNs**.
 
-To run cleanly on macOS systems without requiring Xcode Command Line Tools or a pre-installed Python runtime, `QY Workspace.app/Contents/Resources/python/` embeds an unmodified CPython runtime derived from `astral-sh/python-build-standalone` (with unused `pip`, `setuptools`, and `Tcl/Tk` distributions intentionally pruned in `beta.2` to minimize binary footprint and redistribution complexity).
+To run cleanly on macOS systems without requiring Xcode Command Line Tools or a pre-installed Python runtime, `QY Workspace.app/Contents/Resources/python/` embeds an unmodified CPython runtime derived from `astral-sh/python-build-standalone` (with unused `pip`, `setuptools`, and `Tcl/Tk` distributions intentionally pruned since `v2.1.0-beta.2` to minimize binary footprint and redistribution complexity).
 
 All required license texts listed below are included directly inside **both**:
 1. The mounted `.dmg` root: `LICENSE.md`, `THIRD_PARTY_NOTICES.md`, and `LICENSES/*.txt`
@@ -10,7 +10,7 @@ All required license texts listed below are included directly inside **both**:
 
 ---
 
-## 1. Bundled Components Included in `v2.1.0-beta.2`
+## 1. Bundled Components Included in `v2.2.0-beta.1`
 
 | Component | Exact Observed Version | Upstream Source / Origin | License | Full License File in `LICENSES/` |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Verified via `otool -L` on `python3.11` and `libpython3.11.dylib`:
 ---
 
 ## 3. Intentionally Pruned / Excluded Components
-- **`pip` (`26.3`), `setuptools` (`84.2.1`), `Tcl/Tk` (`libtcl9.0`, `libtcl9tk9.0`, `_tkinter`, `idlelib`, `turtledemo`)**: Unused at runtime by QY Workspace and intentionally removed from the `v2.1.0-beta.2` standalone runtime bundle.
+- **`pip` (`26.3`), `setuptools` (`84.2.1`), `Tcl/Tk` (`libtcl9.0`, `libtcl9tk9.0`, `_tkinter`, `idlelib`, `turtledemo`)**: Unused at runtime by QY Workspace and intentionally removed from the `v2.2.0-beta.1` standalone runtime bundle.
 
 ---
 

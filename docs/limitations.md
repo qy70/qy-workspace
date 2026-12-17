@@ -8,7 +8,7 @@
 2. **Ad-Hoc Signed (Not Apple-Notarized)**:
    - Public beta builds require one-time **System Settings → Privacy & Security → Open Anyway** authorization.
 3. **Public Beta vs. Private Full Edition Cognitive Scope**:
-   - To keep private R&D assets protected, public beta builds replace internal methodology masters with public-risk-acceptable guides (`11.50 / 12` vs `11.80 / 12` private control across 10 paired tasks, `0` critical fails).
+   - The public package uses public guides and generic starter preferences. The [historical comparison](evaluation.md) covers v2.1.0-beta.2. There is no equivalent v2.2 score.
    - QY Workspace makes no claim that locally stored starter assets inside `.app` are impossible to extract.
 4. **External 5-Stranger Validation (`A17`) Remains `NOT_RUN`**.
 5. **Bring Your Own Official AI CLI Accounts**:
